@@ -1,9 +1,9 @@
 [
   {
     "person_id": "psp:person:6491",
-    "vote_events_total": 2883,
-    "present": 2127,
-    "absent": 756,
+    "vote_events_total": 2934,
+    "present": 2164,
+    "absent": 770,
     "name": "Adam Vojtěch",
     "given_names": [
       "Adam"
@@ -31,16 +31,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.737773153,
+    "present_share": 0.7375596455,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6491.jpg"
     }
   },
   {
     "person_id": "psp:person:6997",
-    "vote_events_total": 2883,
-    "present": 1981,
-    "absent": 902,
+    "vote_events_total": 2934,
+    "present": 2031,
+    "absent": 903,
     "name": "Adriana Chochelová",
     "given_names": [
       "Adriana"
@@ -68,16 +68,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6871314603,
+    "present_share": 0.6922290389,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6997.jpg"
     }
   },
   {
     "person_id": "psp:person:6545",
-    "vote_events_total": 2883,
-    "present": 1802,
-    "absent": 1081,
+    "vote_events_total": 2934,
+    "present": 1814,
+    "absent": 1120,
     "name": "Alena Schillerová",
     "given_names": [
       "Alena"
@@ -105,15 +105,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6250433576,
+    "present_share": 0.6182685753,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6545.jpg"
     }
   },
   {
     "person_id": "psp:person:6463",
-    "vote_events_total": 2883,
-    "present": 2036,
+    "vote_events_total": 2934,
+    "present": 2087,
     "absent": 847,
     "name": "Aleš Juchelka",
     "given_names": [
@@ -142,16 +142,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7062088103,
+    "present_share": 0.7113156101,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6463.jpg"
     }
   },
   {
     "person_id": "psp:person:6905",
-    "vote_events_total": 2883,
-    "present": 1782,
-    "absent": 1101,
+    "vote_events_total": 2934,
+    "present": 1794,
+    "absent": 1140,
     "name": "Andrea Hoffmannová",
     "given_names": [
       "Andrea"
@@ -179,16 +179,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6181061394,
+    "present_share": 0.6114519427,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6905.jpg"
     }
   },
   {
     "person_id": "psp:person:6150",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 839,
-    "absent": 2044,
+    "absent": 2095,
     "name": "Andrej Babiš",
     "given_names": [
       "Andrej"
@@ -216,16 +216,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.2910163025,
+    "present_share": 0.2859577369,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6150.jpg"
     }
   },
   {
     "person_id": "psp:person:7026",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2350,
-    "absent": 533,
+    "absent": 584,
     "name": "Anežka Nedomová",
     "given_names": [
       "Anežka"
@@ -253,16 +253,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8151231356,
+    "present_share": 0.8009543286,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7026.jpg"
     }
   },
   {
     "person_id": "psp:person:7035",
-    "vote_events_total": 2883,
-    "present": 2278,
-    "absent": 605,
+    "vote_events_total": 2934,
+    "present": 2327,
+    "absent": 607,
     "name": "Barbora Pipášová",
     "given_names": [
       "Barbora"
@@ -290,15 +290,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7901491502,
+    "present_share": 0.7931152011,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7035.jpg"
     }
   },
   {
     "person_id": "psp:person:7038",
-    "vote_events_total": 2883,
-    "present": 2813,
+    "vote_events_total": 2934,
+    "present": 2864,
     "absent": 70,
     "name": "Barbora Rázga",
     "given_names": [
@@ -327,16 +327,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9757197364,
+    "present_share": 0.976141786,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7038.jpg"
     }
   },
   {
     "person_id": "psp:person:6788",
-    "vote_events_total": 2883,
-    "present": 2326,
-    "absent": 557,
+    "vote_events_total": 2934,
+    "present": 2365,
+    "absent": 569,
     "name": "Barbora Urbanová",
     "given_names": [
       "Barbora"
@@ -364,16 +364,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8067984738,
+    "present_share": 0.806066803,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6788.jpg"
     }
   },
   {
     "person_id": "psp:person:6998",
-    "vote_events_total": 2883,
-    "present": 2257,
-    "absent": 626,
+    "vote_events_total": 2934,
+    "present": 2296,
+    "absent": 638,
     "name": "Benjamin Činčila",
     "given_names": [
       "Benjamin"
@@ -401,16 +401,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7828650711,
+    "present_share": 0.7825494206,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6998.jpg"
     }
   },
   {
     "person_id": "psp:person:6780",
-    "vote_events_total": 2883,
-    "present": 2305,
-    "absent": 578,
+    "vote_events_total": 2934,
+    "present": 2345,
+    "absent": 589,
     "name": "Berenika Peštová",
     "given_names": [
       "Berenika"
@@ -438,15 +438,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7995143947,
+    "present_share": 0.7992501704,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6780.jpg"
     }
   },
   {
     "person_id": "psp:person:7028",
-    "vote_events_total": 2883,
-    "present": 2468,
+    "vote_events_total": 2934,
+    "present": 2519,
     "absent": 415,
     "name": "Bohuslav Niemiec",
     "given_names": [
@@ -475,16 +475,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8560527229,
+    "present_share": 0.8585548739,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7028.jpg"
     }
   },
   {
     "person_id": "psp:person:5512",
-    "vote_events_total": 2883,
-    "present": 2643,
-    "absent": 240,
+    "vote_events_total": 2934,
+    "present": 2692,
+    "absent": 242,
     "name": "Boris Šťastný",
     "given_names": [
       "Boris"
@@ -512,16 +512,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9167533819,
+    "present_share": 0.9175187457,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5512.jpg"
     }
   },
   {
     "person_id": "psp:person:6209",
-    "vote_events_total": 2883,
-    "present": 2432,
-    "absent": 451,
+    "vote_events_total": 2934,
+    "present": 2482,
+    "absent": 452,
     "name": "David Kasal",
     "given_names": [
       "David"
@@ -549,16 +549,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8435657301,
+    "present_share": 0.8459441036,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6209.jpg"
     }
   },
   {
     "person_id": "psp:person:6527",
-    "vote_events_total": 2883,
-    "present": 2327,
-    "absent": 556,
+    "vote_events_total": 2934,
+    "present": 2366,
+    "absent": 568,
     "name": "David Pražák",
     "given_names": [
       "David"
@@ -587,15 +587,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8071453347,
+    "present_share": 0.8064076346,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6527.jpg"
     }
   },
   {
     "person_id": "psp:person:6484",
-    "vote_events_total": 2883,
-    "present": 2793,
+    "vote_events_total": 2934,
+    "present": 2844,
     "absent": 90,
     "name": "David Štolpa",
     "given_names": [
@@ -624,15 +624,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9687825182,
+    "present_share": 0.9693251534,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6484.jpg"
     }
   },
   {
     "person_id": "psp:person:7000",
-    "vote_events_total": 2883,
-    "present": 2498,
+    "vote_events_total": 2934,
+    "present": 2549,
     "absent": 385,
     "name": "Denis Doksanský",
     "given_names": [
@@ -661,15 +661,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8664585501,
+    "present_share": 0.8687798228,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7000.jpg"
     }
   },
   {
     "person_id": "psp:person:6991",
-    "vote_events_total": 2883,
-    "present": 2814,
+    "vote_events_total": 2934,
+    "present": 2865,
     "absent": 69,
     "name": "Drahomír Blažej",
     "given_names": [
@@ -698,15 +698,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9760665973,
+    "present_share": 0.9764826176,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6991.jpg"
     }
   },
   {
     "person_id": "psp:person:6782",
-    "vote_events_total": 2883,
-    "present": 2822,
+    "vote_events_total": 2934,
+    "present": 2873,
     "absent": 61,
     "name": "Drahoslav Ryba",
     "given_names": [
@@ -735,16 +735,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9788414846,
+    "present_share": 0.9792092706,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6782.jpg"
     }
   },
   {
     "person_id": "psp:person:6766",
-    "vote_events_total": 2883,
-    "present": 2454,
-    "absent": 429,
+    "vote_events_total": 2934,
+    "present": 2466,
+    "absent": 468,
     "name": "Eliška Olšáková",
     "given_names": [
       "Eliška"
@@ -772,16 +772,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8511966701,
+    "present_share": 0.8404907975,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6766.jpg"
     }
   },
   {
     "person_id": "psp:person:7061",
-    "vote_events_total": 2883,
-    "present": 2682,
-    "absent": 201,
+    "vote_events_total": 2934,
+    "present": 2731,
+    "absent": 203,
     "name": "Ester Weimerová",
     "given_names": [
       "Ester"
@@ -809,16 +809,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9302809573,
+    "present_share": 0.9308111793,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7061.jpg"
     }
   },
   {
     "person_id": "psp:person:6727",
-    "vote_events_total": 2883,
-    "present": 1642,
-    "absent": 1241,
+    "vote_events_total": 2934,
+    "present": 1681,
+    "absent": 1253,
     "name": "Eva Decroix",
     "given_names": [
       "Eva"
@@ -846,15 +846,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.5695456122,
+    "present_share": 0.5729379686,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6727.jpg"
     }
   },
   {
     "person_id": "psp:person:6457",
-    "vote_events_total": 2883,
-    "present": 2806,
+    "vote_events_total": 2934,
+    "present": 2857,
     "absent": 77,
     "name": "Eva Fialová",
     "given_names": [
@@ -883,16 +883,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.97329171,
+    "present_share": 0.9737559646,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6457.jpg"
     }
   },
   {
     "person_id": "psp:person:7046",
-    "vote_events_total": 2883,
-    "present": 2395,
-    "absent": 488,
+    "vote_events_total": 2934,
+    "present": 2435,
+    "absent": 499,
     "name": "Eva Šrámková",
     "given_names": [
       "Eva"
@@ -920,16 +920,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8307318765,
+    "present_share": 0.829925017,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7046.jpg"
     }
   },
   {
     "person_id": "psp:person:7059",
-    "vote_events_total": 2883,
-    "present": 1685,
-    "absent": 1198,
+    "vote_events_total": 2934,
+    "present": 1725,
+    "absent": 1209,
     "name": "Filip Turek",
     "given_names": [
       "Filip"
@@ -957,15 +957,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.5844606313,
+    "present_share": 0.5879345603,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7059.jpg"
     }
   },
   {
     "person_id": "psp:person:6995",
-    "vote_events_total": 2883,
-    "present": 2861,
+    "vote_events_total": 2934,
+    "present": 2912,
     "absent": 22,
     "name": "František Bureš",
     "given_names": [
@@ -994,15 +994,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.99236906,
+    "present_share": 0.9925017042,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6995.jpg"
     }
   },
   {
     "person_id": "psp:person:6409",
-    "vote_events_total": 2883,
-    "present": 2871,
+    "vote_events_total": 2934,
+    "present": 2922,
     "absent": 12,
     "name": "František Petrtýl",
     "given_names": [
@@ -1031,15 +1031,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9958376691,
+    "present_share": 0.9959100204,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6409.jpg"
     }
   },
   {
     "person_id": "psp:person:7052",
-    "vote_events_total": 2883,
-    "present": 2312,
+    "vote_events_total": 2934,
+    "present": 2363,
     "absent": 571,
     "name": "František Talíř",
     "given_names": [
@@ -1068,15 +1068,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8019424211,
+    "present_share": 0.8053851397,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7052.jpg"
     }
   },
   {
     "person_id": "psp:person:7041",
-    "vote_events_total": 2883,
-    "present": 2569,
+    "vote_events_total": 2934,
+    "present": 2620,
     "absent": 314,
     "name": "Gabriela Sedláčková",
     "given_names": [
@@ -1105,16 +1105,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8910856746,
+    "present_share": 0.8929788684,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7041.jpg"
     }
   },
   {
     "person_id": "psp:person:7049",
-    "vote_events_total": 2883,
-    "present": 2348,
-    "absent": 535,
+    "vote_events_total": 2934,
+    "present": 2349,
+    "absent": 585,
     "name": "Gabriela Svárovská",
     "given_names": [
       "Gabriela"
@@ -1142,16 +1142,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8144294138,
+    "present_share": 0.8006134969,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7049.jpg"
     }
   },
   {
     "person_id": "psp:person:6986",
-    "vote_events_total": 2883,
-    "present": 2285,
-    "absent": 598,
+    "vote_events_total": 2934,
+    "present": 2325,
+    "absent": 609,
     "name": "Hana Ančincová",
     "given_names": [
       "Hana"
@@ -1179,16 +1179,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7925771766,
+    "present_share": 0.7924335378,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6986.jpg"
     }
   },
   {
     "person_id": "psp:person:6769",
-    "vote_events_total": 2883,
-    "present": 1928,
-    "absent": 955,
+    "vote_events_total": 2934,
+    "present": 1968,
+    "absent": 966,
     "name": "Hayato Okamura",
     "given_names": [
       "Hayato"
@@ -1216,16 +1216,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6687478321,
+    "present_share": 0.6707566462,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6769.jpg"
     }
   },
   {
     "person_id": "psp:person:5943",
-    "vote_events_total": 2883,
-    "present": 2326,
-    "absent": 557,
+    "vote_events_total": 2934,
+    "present": 2366,
+    "absent": 568,
     "name": "Helena Langšádlová",
     "given_names": [
       "Helena"
@@ -1253,16 +1253,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8067984738,
+    "present_share": 0.8064076346,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5943.jpg"
     }
   },
   {
     "person_id": "psp:person:6168",
-    "vote_events_total": 2883,
-    "present": 1900,
-    "absent": 983,
+    "vote_events_total": 2934,
+    "present": 1940,
+    "absent": 994,
     "name": "Helena Válková",
     "given_names": [
       "Helena"
@@ -1290,15 +1290,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6590357267,
+    "present_share": 0.6612133606,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6168.jpg"
     }
   },
   {
     "person_id": "psp:person:6738",
-    "vote_events_total": 2883,
-    "present": 2154,
+    "vote_events_total": 2934,
+    "present": 2205,
     "absent": 729,
     "name": "Hubert Lang",
     "given_names": [
@@ -1327,15 +1327,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7471383975,
+    "present_share": 0.7515337423,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6738.jpg"
     }
   },
   {
     "person_id": "psp:person:6758",
-    "vote_events_total": 2883,
-    "present": 2732,
+    "vote_events_total": 2934,
+    "present": 2783,
     "absent": 151,
     "name": "Igor Hendrych",
     "given_names": [
@@ -1364,15 +1364,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9476240028,
+    "present_share": 0.948534424,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6758.jpg"
     }
   },
   {
     "person_id": "psp:person:6996",
-    "vote_events_total": 2883,
-    "present": 2143,
+    "vote_events_total": 2934,
+    "present": 2194,
     "absent": 740,
     "name": "Igor Červený",
     "given_names": [
@@ -1401,16 +1401,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7433229275,
+    "present_share": 0.7477845944,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6996.jpg"
     }
   },
   {
     "person_id": "psp:person:7003",
-    "vote_events_total": 2883,
-    "present": 2145,
-    "absent": 738,
+    "vote_events_total": 2934,
+    "present": 2194,
+    "absent": 740,
     "name": "Irena Ferčíková Konečná",
     "given_names": [
       "Irena"
@@ -1438,16 +1438,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7440166493,
+    "present_share": 0.7477845944,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7003.jpg"
     }
   },
   {
     "person_id": "psp:person:7027",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2466,
-    "absent": 417,
+    "absent": 468,
     "name": "Irena Němcová",
     "given_names": [
       "Irena"
@@ -1475,16 +1475,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.855359001,
+    "present_share": 0.8404907975,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7027.jpg"
     }
   },
   {
     "person_id": "psp:person:5700",
-    "vote_events_total": 2883,
-    "present": 1988,
-    "absent": 895,
+    "vote_events_total": 2934,
+    "present": 2028,
+    "absent": 906,
     "name": "Ivan Adamec",
     "given_names": [
       "Ivan"
@@ -1512,16 +1512,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6895594866,
+    "present_share": 0.691206544,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5700.jpg"
     }
   },
   {
     "person_id": "psp:person:6433",
-    "vote_events_total": 2883,
-    "present": 2015,
-    "absent": 868,
+    "vote_events_total": 2934,
+    "present": 2054,
+    "absent": 880,
     "name": "Ivan Bartoš",
     "given_names": [
       "Ivan"
@@ -1549,15 +1549,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6989247312,
+    "present_share": 0.7000681663,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6433.jpg"
     }
   },
   {
     "person_id": "psp:person:6732",
-    "vote_events_total": 2883,
-    "present": 2783,
+    "vote_events_total": 2934,
+    "present": 2834,
     "absent": 100,
     "name": "Ivana Mádlová",
     "given_names": [
@@ -1586,15 +1586,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9653139091,
+    "present_share": 0.9659168371,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6732.jpg"
     }
   },
   {
     "person_id": "psp:person:6459",
-    "vote_events_total": 2883,
-    "present": 2587,
+    "vote_events_total": 2934,
+    "present": 2638,
     "absent": 296,
     "name": "Jakub Janda",
     "given_names": [
@@ -1623,16 +1623,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.897329171,
+    "present_share": 0.8991138378,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6459.jpg"
     }
   },
   {
     "person_id": "psp:person:7015",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2643,
-    "absent": 240,
+    "absent": 291,
     "name": "Jakub Krainer",
     "given_names": [
       "Jakub"
@@ -1660,16 +1660,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9167533819,
+    "present_share": 0.9008179959,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7015.jpg"
     }
   },
   {
     "person_id": "psp:person:6178",
-    "vote_events_total": 2883,
-    "present": 1909,
-    "absent": 974,
+    "vote_events_total": 2934,
+    "present": 1958,
+    "absent": 976,
     "name": "Jan Bartošek",
     "given_names": [
       "Jan"
@@ -1697,16 +1697,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6621574749,
+    "present_share": 0.6673483299,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6178.jpg"
     }
   },
   {
     "person_id": "psp:person:5379",
-    "vote_events_total": 2883,
-    "present": 2032,
-    "absent": 851,
+    "vote_events_total": 2934,
+    "present": 2072,
+    "absent": 862,
     "name": "Jan Bauer",
     "given_names": [
       "Jan"
@@ -1734,15 +1734,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7048213666,
+    "present_share": 0.7062031357,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5379.jpg"
     }
   },
   {
     "person_id": "psp:person:6722",
-    "vote_events_total": 2883,
-    "present": 2642,
+    "vote_events_total": 2934,
+    "present": 2693,
     "absent": 241,
     "name": "Jan Berki",
     "given_names": [
@@ -1771,16 +1771,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.916406521,
+    "present_share": 0.9178595774,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6722.jpg"
     }
   },
   {
     "person_id": "psp:person:5899",
-    "vote_events_total": 2883,
-    "present": 2210,
-    "absent": 673,
+    "vote_events_total": 2934,
+    "present": 2259,
+    "absent": 675,
     "name": "Jan Bureš",
     "given_names": [
       "Jan"
@@ -1808,15 +1808,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7665626084,
+    "present_share": 0.7699386503,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5899.jpg"
     }
   },
   {
     "person_id": "psp:person:6455",
-    "vote_events_total": 2883,
-    "present": 2201,
+    "vote_events_total": 2934,
+    "present": 2252,
     "absent": 682,
     "name": "Jan Hrnčíř",
     "given_names": [
@@ -1845,15 +1845,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7634408602,
+    "present_share": 0.7675528289,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6455.jpg"
     }
   },
   {
     "person_id": "psp:person:6687",
-    "vote_events_total": 2883,
-    "present": 2555,
+    "vote_events_total": 2934,
+    "present": 2606,
     "absent": 328,
     "name": "Jan Jakob",
     "given_names": [
@@ -1882,16 +1882,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8862296219,
+    "present_share": 0.8882072256,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6687.jpg"
     }
   },
   {
     "person_id": "psp:person:6537",
-    "vote_events_total": 2883,
-    "present": 1895,
-    "absent": 988,
+    "vote_events_total": 2934,
+    "present": 1945,
+    "absent": 989,
     "name": "Jan Lipavský",
     "given_names": [
       "Jan"
@@ -1919,16 +1919,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6573014221,
+    "present_share": 0.6629175187,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6537.jpg"
     }
   },
   {
     "person_id": "psp:person:7030",
-    "vote_events_total": 2883,
-    "present": 1854,
-    "absent": 1029,
+    "vote_events_total": 2934,
+    "present": 1894,
+    "absent": 1040,
     "name": "Jan Papajanovský",
     "given_names": [
       "Jan"
@@ -1956,15 +1956,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6430801249,
+    "present_share": 0.6455351057,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7030.jpg"
     }
   },
   {
     "person_id": "psp:person:6500",
-    "vote_events_total": 2883,
-    "present": 2364,
+    "vote_events_total": 2934,
+    "present": 2415,
     "absent": 519,
     "name": "Jan Richter",
     "given_names": [
@@ -1993,16 +1993,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8199791883,
+    "present_share": 0.8231083845,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6500.jpg"
     }
   },
   {
     "person_id": "psp:person:6418",
-    "vote_events_total": 2883,
-    "present": 2201,
-    "absent": 682,
+    "vote_events_total": 2934,
+    "present": 2238,
+    "absent": 696,
     "name": "Jan Skopeček",
     "given_names": [
       "Jan"
@@ -2030,16 +2030,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7634408602,
+    "present_share": 0.7627811861,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6418.jpg"
     }
   },
   {
     "person_id": "psp:person:7050",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 1677,
-    "absent": 1206,
+    "absent": 1257,
     "name": "Jan Sviták",
     "given_names": [
       "Jan"
@@ -2067,16 +2067,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.581685744,
+    "present_share": 0.5715746421,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7050.jpg"
     }
   },
   {
     "person_id": "psp:person:6783",
-    "vote_events_total": 2883,
-    "present": 2304,
-    "absent": 579,
+    "vote_events_total": 2934,
+    "present": 2343,
+    "absent": 591,
     "name": "Jan Síla",
     "given_names": [
       "Jan"
@@ -2104,15 +2104,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7991675338,
+    "present_share": 0.7985685072,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6783.jpg"
     }
   },
   {
     "person_id": "psp:person:6719",
-    "vote_events_total": 2883,
-    "present": 1837,
+    "vote_events_total": 2934,
+    "present": 1888,
     "absent": 1046,
     "name": "Jana Bačíková",
     "given_names": [
@@ -2141,16 +2141,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6371834894,
+    "present_share": 0.6434901159,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6719.jpg"
     }
   },
   {
     "person_id": "psp:person:6723",
-    "vote_events_total": 2883,
-    "present": 2232,
-    "absent": 651,
+    "vote_events_total": 2934,
+    "present": 2247,
+    "absent": 687,
     "name": "Jana Berkovcová",
     "given_names": [
       "Jana"
@@ -2178,16 +2178,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7741935484,
+    "present_share": 0.7658486708,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6723.jpg"
     }
   },
   {
     "person_id": "psp:person:7068",
-    "vote_events_total": 2881,
-    "present": 2811,
-    "absent": 70,
+    "vote_events_total": 2932,
+    "present": 2861,
+    "absent": 71,
     "name": "Jana Demjanová",
     "given_names": [
       "Jana"
@@ -2215,16 +2215,16 @@
         "since": "2025-11-03"
       }
     ],
-    "present_share": 0.9757028809,
+    "present_share": 0.9757844475,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7068.jpg"
     }
   },
   {
     "person_id": "psp:person:7004",
-    "vote_events_total": 2883,
-    "present": 2042,
-    "absent": 841,
+    "vote_events_total": 2934,
+    "present": 2082,
+    "absent": 852,
     "name": "Jana Filipovičová",
     "given_names": [
       "Jana"
@@ -2252,15 +2252,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7082899757,
+    "present_share": 0.7096114519,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7004.jpg"
     }
   },
   {
     "person_id": "psp:person:6753",
-    "vote_events_total": 2883,
-    "present": 2858,
+    "vote_events_total": 2934,
+    "present": 2909,
     "absent": 25,
     "name": "Jana Hanzlíková",
     "given_names": [
@@ -2289,16 +2289,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9913284773,
+    "present_share": 0.9914792093,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6753.jpg"
     }
   },
   {
     "person_id": "psp:person:6466",
-    "vote_events_total": 2883,
-    "present": 2116,
-    "absent": 767,
+    "vote_events_total": 2934,
+    "present": 2165,
+    "absent": 769,
     "name": "Jana Krutáková",
     "given_names": [
       "Jana"
@@ -2326,15 +2326,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.733957683,
+    "present_share": 0.7379004772,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6466.jpg"
     }
   },
   {
     "person_id": "psp:person:7025",
-    "vote_events_total": 2883,
-    "present": 2645,
+    "vote_events_total": 2934,
+    "present": 2696,
     "absent": 238,
     "name": "Jana Murová",
     "given_names": [
@@ -2363,15 +2363,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9174471037,
+    "present_share": 0.9188820723,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7025.jpg"
     }
   },
   {
     "person_id": "psp:person:6225",
-    "vote_events_total": 2883,
-    "present": 2162,
+    "vote_events_total": 2934,
+    "present": 2213,
     "absent": 721,
     "name": "Jana Pastuchová",
     "given_names": [
@@ -2400,15 +2400,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7499132848,
+    "present_share": 0.7542603954,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6225.jpg"
     }
   },
   {
     "person_id": "psp:person:7032",
-    "vote_events_total": 2883,
-    "present": 2324,
+    "vote_events_total": 2934,
+    "present": 2375,
     "absent": 559,
     "name": "Jana Patková",
     "given_names": [
@@ -2437,16 +2437,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.806104752,
+    "present_share": 0.8094751193,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7032.jpg"
     }
   },
   {
     "person_id": "psp:person:5903",
-    "vote_events_total": 2883,
-    "present": 1842,
-    "absent": 1041,
+    "vote_events_total": 2934,
+    "present": 1882,
+    "absent": 1052,
     "name": "Jana Černochová",
     "given_names": [
       "Jana"
@@ -2474,16 +2474,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.638917794,
+    "present_share": 0.6414451261,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5903.jpg"
     }
   },
   {
     "person_id": "psp:person:6190",
-    "vote_events_total": 2883,
-    "present": 1924,
-    "absent": 959,
+    "vote_events_total": 2934,
+    "present": 1964,
+    "absent": 970,
     "name": "Jaroslav Faltýnek",
     "given_names": [
       "Jaroslav"
@@ -2511,16 +2511,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6673603885,
+    "present_share": 0.6693933197,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6190.jpg"
     }
   },
   {
     "person_id": "psp:person:5911",
-    "vote_events_total": 2883,
-    "present": 2118,
-    "absent": 765,
+    "vote_events_total": 2934,
+    "present": 2168,
+    "absent": 766,
     "name": "Jaroslav Foldyna",
     "given_names": [
       "Jaroslav"
@@ -2548,16 +2548,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7346514048,
+    "present_share": 0.7389229721,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5911.jpg"
     }
   },
   {
     "person_id": "psp:person:7037",
-    "vote_events_total": 2883,
-    "present": 1929,
-    "absent": 954,
+    "vote_events_total": 2934,
+    "present": 1963,
+    "absent": 971,
     "name": "Jindřich Rajchl",
     "given_names": [
       "Jindřich"
@@ -2585,15 +2585,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.669094693,
+    "present_share": 0.6690524881,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7037.jpg"
     }
   },
   {
     "person_id": "psp:person:7056",
-    "vote_events_total": 2883,
-    "present": 2349,
+    "vote_events_total": 2934,
+    "present": 2400,
     "absent": 534,
     "name": "Jitka Volfová",
     "given_names": [
@@ -2622,15 +2622,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8147762747,
+    "present_share": 0.81799591,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7056.jpg"
     }
   },
   {
     "person_id": "psp:person:7009",
-    "vote_events_total": 2883,
-    "present": 2807,
+    "vote_events_total": 2934,
+    "present": 2858,
     "absent": 76,
     "name": "Jiřina Klčová",
     "given_names": [
@@ -2659,15 +2659,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9736385709,
+    "present_share": 0.9740967962,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7009.jpg"
     }
   },
   {
     "person_id": "psp:person:6987",
-    "vote_events_total": 2883,
-    "present": 2461,
+    "vote_events_total": 2934,
+    "present": 2512,
     "absent": 422,
     "name": "Jiří Barták",
     "given_names": [
@@ -2696,16 +2696,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8536246965,
+    "present_share": 0.8561690525,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6987.jpg"
     }
   },
   {
     "person_id": "psp:person:6993",
-    "vote_events_total": 2883,
-    "present": 2726,
-    "absent": 157,
+    "vote_events_total": 2934,
+    "present": 2762,
+    "absent": 172,
     "name": "Jiří Bouška",
     "given_names": [
       "Jiří"
@@ -2733,16 +2733,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9455428373,
+    "present_share": 0.9413769598,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6993.jpg"
     }
   },
   {
     "person_id": "psp:person:6755",
-    "vote_events_total": 2883,
-    "present": 1913,
-    "absent": 970,
+    "vote_events_total": 2934,
+    "present": 1952,
+    "absent": 982,
     "name": "Jiří Havránek",
     "given_names": [
       "Jiří"
@@ -2770,16 +2770,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6635449185,
+    "present_share": 0.6653033401,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6755.jpg"
     }
   },
   {
     "person_id": "psp:person:6803",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2222,
-    "absent": 661,
+    "absent": 712,
     "name": "Jiří Horák",
     "given_names": [
       "Jiří"
@@ -2807,15 +2807,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7707249393,
+    "present_share": 0.75732788,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6803.jpg"
     }
   },
   {
     "person_id": "psp:person:7108",
-    "vote_events_total": 1388,
-    "present": 1349,
+    "vote_events_total": 1439,
+    "present": 1400,
     "absent": 39,
     "name": "Jiří Kotlík",
     "given_names": [
@@ -2844,15 +2844,15 @@
         "since": "2026-06-18"
       }
     ],
-    "present_share": 0.9719020173,
+    "present_share": 0.9728978457,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7108.jpg"
     }
   },
   {
     "person_id": "psp:person:6534",
-    "vote_events_total": 2883,
-    "present": 2445,
+    "vote_events_total": 2934,
+    "present": 2496,
     "absent": 438,
     "name": "Jiří Mašek",
     "given_names": [
@@ -2881,15 +2881,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.848074922,
+    "present_share": 0.8507157464,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6534.jpg"
     }
   },
   {
     "person_id": "psp:person:7067",
-    "vote_events_total": 2881,
-    "present": 2836,
+    "vote_events_total": 2932,
+    "present": 2887,
     "absent": 45,
     "name": "Jiří Penc",
     "given_names": [
@@ -2918,16 +2918,16 @@
         "since": "2025-11-03"
       }
     ],
-    "present_share": 0.9843804235,
+    "present_share": 0.9846521146,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7067.jpg"
     }
   },
   {
     "person_id": "psp:person:5273",
-    "vote_events_total": 2883,
-    "present": 2147,
-    "absent": 736,
+    "vote_events_total": 2934,
+    "present": 2186,
+    "absent": 748,
     "name": "Jiří Pospíšil",
     "given_names": [
       "Jiří"
@@ -2955,16 +2955,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7447103711,
+    "present_share": 0.7450579414,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5273.jpg"
     }
   },
   {
     "person_id": "psp:person:6515",
-    "vote_events_total": 2883,
-    "present": 2535,
-    "absent": 348,
+    "vote_events_total": 2934,
+    "present": 2575,
+    "absent": 359,
     "name": "Jiří Strýček",
     "given_names": [
       "Jiří"
@@ -2992,15 +2992,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8792924037,
+    "present_share": 0.8776414451,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6515.jpg"
     }
   },
   {
     "person_id": "psp:person:7033",
-    "vote_events_total": 2883,
-    "present": 2666,
+    "vote_events_total": 2934,
+    "present": 2717,
     "absent": 217,
     "name": "Jiří Svoboda",
     "given_names": [
@@ -3029,15 +3029,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9247311828,
+    "present_share": 0.9260395365,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7033.jpg"
     }
   },
   {
     "person_id": "psp:person:7055",
-    "vote_events_total": 2883,
-    "present": 1812,
+    "vote_events_total": 2934,
+    "present": 1863,
     "absent": 1071,
     "name": "Jiří Vojáček",
     "given_names": [
@@ -3066,16 +3066,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6285119667,
+    "present_share": 0.6349693252,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7055.jpg"
     }
   },
   {
     "person_id": "psp:person:6750",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2064,
-    "absent": 819,
+    "absent": 870,
     "name": "Josef Flek",
     "given_names": [
       "Josef"
@@ -3103,7 +3103,7 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7159209157,
+    "present_share": 0.7034764826,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6750.jpg"
     }
@@ -3150,9 +3150,9 @@
   },
   {
     "person_id": "psp:person:6664",
-    "vote_events_total": 2248,
+    "vote_events_total": 2299,
     "present": 1884,
-    "absent": 364,
+    "absent": 415,
     "name": "Josef Nerušil",
     "given_names": [
       "Josef"
@@ -3180,16 +3180,16 @@
         "since": "2026-03-11"
       }
     ],
-    "present_share": 0.8380782918,
+    "present_share": 0.8194867334,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6664.jpg"
     }
   },
   {
     "person_id": "psp:person:6946",
-    "vote_events_total": 2883,
-    "present": 2317,
-    "absent": 566,
+    "vote_events_total": 2934,
+    "present": 2357,
+    "absent": 577,
     "name": "Josef Váňa",
     "given_names": [
       "Josef"
@@ -3217,16 +3217,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8036767256,
+    "present_share": 0.80334015,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6946.jpg"
     }
   },
   {
     "person_id": "psp:person:7044",
-    "vote_events_total": 2883,
-    "present": 2317,
-    "absent": 566,
+    "vote_events_total": 2934,
+    "present": 2366,
+    "absent": 568,
     "name": "Julie Smejkalová",
     "given_names": [
       "Julie"
@@ -3254,16 +3254,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8036767256,
+    "present_share": 0.8064076346,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7044.jpg"
     }
   },
   {
     "person_id": "psp:person:6447",
-    "vote_events_total": 2883,
-    "present": 2687,
-    "absent": 196,
+    "vote_events_total": 2934,
+    "present": 2727,
+    "absent": 207,
     "name": "Kamal Farhan",
     "given_names": [
       "Kamal"
@@ -3291,7 +3291,7 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9320152619,
+    "present_share": 0.9294478528,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6447.jpg"
     }
@@ -3338,9 +3338,9 @@
   },
   {
     "person_id": "psp:person:7002",
-    "vote_events_total": 2883,
-    "present": 1978,
-    "absent": 905,
+    "vote_events_total": 2934,
+    "present": 2017,
+    "absent": 917,
     "name": "Karel Dvořák",
     "given_names": [
       "Karel"
@@ -3368,15 +3368,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6860908776,
+    "present_share": 0.687457396,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7002.jpg"
     }
   },
   {
     "person_id": "psp:person:6751",
-    "vote_events_total": 2883,
-    "present": 2623,
+    "vote_events_total": 2934,
+    "present": 2674,
     "absent": 260,
     "name": "Karel Haas",
     "given_names": [
@@ -3405,16 +3405,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9098161637,
+    "present_share": 0.9113837764,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6751.jpg"
     }
   },
   {
     "person_id": "psp:person:6621",
-    "vote_events_total": 2883,
-    "present": 1216,
-    "absent": 1667,
+    "vote_events_total": 2934,
+    "present": 1255,
+    "absent": 1679,
     "name": "Karel Havlíček",
     "given_names": [
       "Karel"
@@ -3442,16 +3442,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.4217828651,
+    "present_share": 0.4277436946,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6621.jpg"
     }
   },
   {
     "person_id": "psp:person:6240",
-    "vote_events_total": 2883,
-    "present": 2005,
-    "absent": 878,
+    "vote_events_total": 2934,
+    "present": 2038,
+    "absent": 896,
     "name": "Karel Tureček",
     "given_names": [
       "Karel"
@@ -3479,15 +3479,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6954561221,
+    "present_share": 0.6946148603,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6240.jpg"
     }
   },
   {
     "person_id": "psp:person:7005",
-    "vote_events_total": 2883,
-    "present": 2746,
+    "vote_events_total": 2934,
+    "present": 2797,
     "absent": 137,
     "name": "Karin Gajdová",
     "given_names": [
@@ -3516,15 +3516,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9524800555,
+    "present_share": 0.9533060668,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7005.jpg"
     }
   },
   {
     "person_id": "psp:person:6999",
-    "vote_events_total": 2883,
-    "present": 1984,
+    "vote_events_total": 2934,
+    "present": 2035,
     "absent": 899,
     "name": "Katerina Demetrashvili",
     "given_names": [
@@ -3553,15 +3553,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.688172043,
+    "present_share": 0.6935923654,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6999.jpg"
     }
   },
   {
     "person_id": "psp:person:7048",
-    "vote_events_total": 2883,
-    "present": 2169,
+    "vote_events_total": 2934,
+    "present": 2220,
     "absent": 714,
     "name": "Kateřina Stojanová",
     "given_names": [
@@ -3590,15 +3590,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7523413111,
+    "present_share": 0.7566462168,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7048.jpg"
     }
   },
   {
     "person_id": "psp:person:6172",
-    "vote_events_total": 2883,
-    "present": 2046,
+    "vote_events_total": 2934,
+    "present": 2097,
     "absent": 837,
     "name": "Ladislav Okleštěk",
     "given_names": [
@@ -3627,15 +3627,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7096774194,
+    "present_share": 0.7147239264,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6172.jpg"
     }
   },
   {
     "person_id": "psp:person:6431",
-    "vote_events_total": 2883,
-    "present": 2164,
+    "vote_events_total": 2934,
+    "present": 2215,
     "absent": 719,
     "name": "Lenka Dražilová",
     "given_names": [
@@ -3664,15 +3664,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7506070066,
+    "present_share": 0.7549420586,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6431.jpg"
     }
   },
   {
     "person_id": "psp:person:7023",
-    "vote_events_total": 2883,
-    "present": 2276,
+    "vote_events_total": 2934,
+    "present": 2327,
     "absent": 607,
     "name": "Lenka Martínková Španihelová",
     "given_names": [
@@ -3701,16 +3701,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7894554284,
+    "present_share": 0.7931152011,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7023.jpg"
     }
   },
   {
     "person_id": "psp:person:7106",
-    "vote_events_total": 1641,
+    "vote_events_total": 1692,
     "present": 1481,
-    "absent": 160,
+    "absent": 211,
     "name": "Libor Forman",
     "given_names": [
       "Libor"
@@ -3738,16 +3738,16 @@
         "since": "2026-05-29"
       }
     ],
-    "present_share": 0.9024984765,
+    "present_share": 0.8752955083,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7106.jpg"
     }
   },
   {
     "person_id": "psp:person:6693",
-    "vote_events_total": 2883,
-    "present": 1639,
-    "absent": 1244,
+    "vote_events_total": 2934,
+    "present": 1678,
+    "absent": 1256,
     "name": "Libor Hoppe",
     "given_names": [
       "Libor"
@@ -3775,15 +3775,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.5685050295,
+    "present_share": 0.5719154738,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6693.jpg"
     }
   },
   {
     "person_id": "psp:person:6787",
-    "vote_events_total": 2883,
-    "present": 2512,
+    "vote_events_total": 2934,
+    "present": 2563,
     "absent": 371,
     "name": "Libor Turek",
     "given_names": [
@@ -3812,16 +3812,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8713146028,
+    "present_share": 0.8735514656,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6787.jpg"
     }
   },
   {
     "person_id": "psp:person:7058",
-    "vote_events_total": 2883,
-    "present": 2518,
-    "absent": 365,
+    "vote_events_total": 2934,
+    "present": 2560,
+    "absent": 374,
     "name": "Libor Vondráček",
     "given_names": [
       "Libor"
@@ -3849,16 +3849,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8733957683,
+    "present_share": 0.8725289707,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7058.jpg"
     }
   },
   {
     "person_id": "psp:person:6544",
-    "vote_events_total": 2883,
-    "present": 1995,
-    "absent": 888,
+    "vote_events_total": 2934,
+    "present": 2026,
+    "absent": 908,
     "name": "Lubomír Metnar",
     "given_names": [
       "Lubomír"
@@ -3886,15 +3886,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.691987513,
+    "present_share": 0.6905248807,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6544.jpg"
     }
   },
   {
     "person_id": "psp:person:6730",
-    "vote_events_total": 2883,
-    "present": 2656,
+    "vote_events_total": 2934,
+    "present": 2707,
     "absent": 227,
     "name": "Lubomír Wenzl",
     "given_names": [
@@ -3923,16 +3923,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9212625737,
+    "present_share": 0.9226312202,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6730.jpg"
     }
   },
   {
     "person_id": "psp:person:6989",
-    "vote_events_total": 2883,
-    "present": 2324,
-    "absent": 559,
+    "vote_events_total": 2934,
+    "present": 2374,
+    "absent": 560,
     "name": "Lucie Bartošová",
     "given_names": [
       "Lucie"
@@ -3960,15 +3960,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.806104752,
+    "present_share": 0.8091342877,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6989.jpg"
     }
   },
   {
     "person_id": "psp:person:7042",
-    "vote_events_total": 2883,
-    "present": 1949,
+    "vote_events_total": 2934,
+    "present": 2000,
     "absent": 934,
     "name": "Lucie Sedmihradská",
     "given_names": [
@@ -3997,15 +3997,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6760319112,
+    "present_share": 0.6816632584,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7042.jpg"
     }
   },
   {
     "person_id": "psp:person:6479",
-    "vote_events_total": 2883,
-    "present": 2831,
+    "vote_events_total": 2934,
+    "present": 2882,
     "absent": 52,
     "name": "Lucie Šafránková",
     "given_names": [
@@ -4034,16 +4034,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9819632327,
+    "present_share": 0.9822767553,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6479.jpg"
     }
   },
   {
     "person_id": "psp:person:6789",
-    "vote_events_total": 2883,
-    "present": 2226,
-    "absent": 657,
+    "vote_events_total": 2934,
+    "present": 2266,
+    "absent": 668,
     "name": "Lukáš Vlček",
     "given_names": [
       "Lukáš"
@@ -4071,15 +4071,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7721123829,
+    "present_share": 0.7723244717,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6789.jpg"
     }
   },
   {
     "person_id": "psp:person:4",
-    "vote_events_total": 2883,
-    "present": 2378,
+    "vote_events_total": 2934,
+    "present": 2429,
     "absent": 505,
     "name": "Marek Benda",
     "given_names": [
@@ -4108,16 +4108,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8248352411,
+    "present_share": 0.8278800273,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i4.jpg"
     }
   },
   {
     "person_id": "psp:person:6533",
-    "vote_events_total": 2883,
-    "present": 2850,
-    "absent": 33,
+    "vote_events_total": 2934,
+    "present": 2890,
+    "absent": 44,
     "name": "Marek Novák",
     "given_names": [
       "Marek"
@@ -4145,15 +4145,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.98855359,
+    "present_share": 0.9850034083,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6533.jpg"
     }
   },
   {
     "person_id": "psp:person:6513",
-    "vote_events_total": 2883,
-    "present": 2429,
+    "vote_events_total": 2934,
+    "present": 2480,
     "absent": 454,
     "name": "Marek Výborný",
     "given_names": [
@@ -4182,15 +4182,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8425251474,
+    "present_share": 0.8452624404,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6513.jpg"
     }
   },
   {
     "person_id": "psp:person:6154",
-    "vote_events_total": 2883,
-    "present": 1975,
+    "vote_events_total": 2934,
+    "present": 2026,
     "absent": 908,
     "name": "Marek Ženíšek",
     "given_names": [
@@ -4219,16 +4219,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6850502948,
+    "present_share": 0.6905248807,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6154.jpg"
     }
   },
   {
     "person_id": "psp:person:6205",
-    "vote_events_total": 2883,
-    "present": 1930,
-    "absent": 953,
+    "vote_events_total": 2934,
+    "present": 1979,
+    "absent": 955,
     "name": "Marian Jurečka",
     "given_names": [
       "Marian"
@@ -4256,15 +4256,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6694415539,
+    "present_share": 0.6745057941,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6205.jpg"
     }
   },
   {
     "person_id": "psp:person:7018",
-    "vote_events_total": 2883,
-    "present": 2479,
+    "vote_events_total": 2934,
+    "present": 2530,
     "absent": 404,
     "name": "Marie Kršková",
     "given_names": [
@@ -4293,16 +4293,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8598681929,
+    "present_share": 0.8623040218,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7018.jpg"
     }
   },
   {
     "person_id": "psp:person:6745",
-    "vote_events_total": 2883,
-    "present": 2568,
-    "absent": 315,
+    "vote_events_total": 2934,
+    "present": 2576,
+    "absent": 358,
     "name": "Marie Pošarová",
     "given_names": [
       "Marie"
@@ -4330,7 +4330,7 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8907388137,
+    "present_share": 0.8779822768,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6745.jpg"
     }
@@ -4377,9 +4377,9 @@
   },
   {
     "person_id": "psp:person:6435",
-    "vote_events_total": 2883,
-    "present": 2490,
-    "absent": 393,
+    "vote_events_total": 2934,
+    "present": 2539,
+    "absent": 395,
     "name": "Martin Baxa",
     "given_names": [
       "Martin"
@@ -4407,16 +4407,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8636836629,
+    "present_share": 0.8653715065,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6435.jpg"
     }
   },
   {
     "person_id": "psp:person:6211",
-    "vote_events_total": 2883,
-    "present": 1951,
-    "absent": 932,
+    "vote_events_total": 2934,
+    "present": 1991,
+    "absent": 943,
     "name": "Martin Kolovratník",
     "given_names": [
       "Martin"
@@ -4444,16 +4444,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.676725633,
+    "present_share": 0.6785957737,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6211.jpg"
     }
   },
   {
     "person_id": "psp:person:7021",
-    "vote_events_total": 2883,
-    "present": 2647,
-    "absent": 236,
+    "vote_events_total": 2934,
+    "present": 2697,
+    "absent": 237,
     "name": "Martin Kupec",
     "given_names": [
       "Martin"
@@ -4481,16 +4481,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9181408255,
+    "present_share": 0.9192229039,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7021.jpg"
     }
   },
   {
     "person_id": "psp:person:6538",
-    "vote_events_total": 2883,
-    "present": 1573,
-    "absent": 1310,
+    "vote_events_total": 2934,
+    "present": 1622,
+    "absent": 1312,
     "name": "Martin Kupka",
     "given_names": [
       "Martin"
@@ -4518,15 +4518,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.5456122095,
+    "present_share": 0.5528289025,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6538.jpg"
     }
   },
   {
     "person_id": "psp:person:7062",
-    "vote_events_total": 2883,
-    "present": 2567,
+    "vote_events_total": 2934,
+    "present": 2618,
     "absent": 316,
     "name": "Martin Záhoř",
     "given_names": [
@@ -4555,15 +4555,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8903919528,
+    "present_share": 0.8922972052,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7062.jpg"
     }
   },
   {
     "person_id": "psp:person:7065",
-    "vote_events_total": 2864,
-    "present": 2208,
+    "vote_events_total": 2915,
+    "present": 2259,
     "absent": 656,
     "name": "Martin Šmída",
     "given_names": [
@@ -4592,15 +4592,15 @@
         "since": "2025-11-05"
       }
     ],
-    "present_share": 0.7709497207,
+    "present_share": 0.7749571184,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7065.jpg"
     }
   },
   {
     "person_id": "psp:person:7006",
-    "vote_events_total": 2883,
-    "present": 1950,
+    "vote_events_total": 2934,
+    "present": 2001,
     "absent": 933,
     "name": "Matěj Gregor",
     "given_names": [
@@ -4629,15 +4629,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6763787721,
+    "present_share": 0.68200409,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7006.jpg"
     }
   },
   {
     "person_id": "psp:person:7011",
-    "vote_events_total": 2883,
-    "present": 2029,
+    "vote_events_total": 2934,
+    "present": 2080,
     "absent": 854,
     "name": "Matěj Hlavatý",
     "given_names": [
@@ -4666,16 +4666,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7037807839,
+    "present_share": 0.7089297887,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7011.jpg"
     }
   },
   {
     "person_id": "psp:person:6754",
-    "vote_events_total": 2883,
-    "present": 1766,
-    "absent": 1117,
+    "vote_events_total": 2934,
+    "present": 1815,
+    "absent": 1119,
     "name": "Matěj Ondřej Havel",
     "given_names": [
       "Matěj Ondřej"
@@ -4703,15 +4703,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6125563649,
+    "present_share": 0.618609407,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6754.jpg"
     }
   },
   {
     "person_id": "psp:person:7024",
-    "vote_events_total": 2883,
-    "present": 2269,
+    "vote_events_total": 2934,
+    "present": 2320,
     "absent": 614,
     "name": "Michaela Moricová",
     "given_names": [
@@ -4740,16 +4740,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.787027402,
+    "present_share": 0.7907293797,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7024.jpg"
     }
   },
   {
     "person_id": "psp:person:6767",
-    "vote_events_total": 2883,
-    "present": 1853,
-    "absent": 1030,
+    "vote_events_total": 2934,
+    "present": 1892,
+    "absent": 1042,
     "name": "Michaela Řehková",
     "given_names": [
       "Michaela"
@@ -4777,16 +4777,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.642733264,
+    "present_share": 0.6448534424,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6767.jpg"
     }
   },
   {
     "person_id": "psp:person:6763",
-    "vote_events_total": 2883,
-    "present": 2410,
-    "absent": 473,
+    "vote_events_total": 2934,
+    "present": 2459,
+    "absent": 475,
     "name": "Michaela Šebelová",
     "given_names": [
       "Michaela"
@@ -4814,16 +4814,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8359347901,
+    "present_share": 0.8381049761,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6763.jpg"
     }
   },
   {
     "person_id": "psp:person:6216",
-    "vote_events_total": 2883,
-    "present": 1974,
-    "absent": 909,
+    "vote_events_total": 2934,
+    "present": 2014,
+    "absent": 920,
     "name": "Michal Kučera",
     "given_names": [
       "Michal"
@@ -4851,15 +4851,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6847034339,
+    "present_share": 0.6864349012,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6216.jpg"
     }
   },
   {
     "person_id": "psp:person:6523",
-    "vote_events_total": 2883,
-    "present": 2565,
+    "vote_events_total": 2934,
+    "present": 2616,
     "absent": 318,
     "name": "Michal Ratiborský",
     "given_names": [
@@ -4888,15 +4888,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.889698231,
+    "present_share": 0.8916155419,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6523.jpg"
     }
   },
   {
     "person_id": "psp:person:6796",
-    "vote_events_total": 2883,
-    "present": 2513,
+    "vote_events_total": 2934,
+    "present": 2564,
     "absent": 370,
     "name": "Michal Zuna",
     "given_names": [
@@ -4925,15 +4925,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8716614638,
+    "present_share": 0.8738922972,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6796.jpg"
     }
   },
   {
     "person_id": "psp:person:6185",
-    "vote_events_total": 2883,
-    "present": 2650,
+    "vote_events_total": 2934,
+    "present": 2701,
     "absent": 233,
     "name": "Milan Brázdil",
     "given_names": [
@@ -4962,15 +4962,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9191814083,
+    "present_share": 0.9205862304,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6185.jpg"
     }
   },
   {
     "person_id": "psp:person:6201",
-    "vote_events_total": 2883,
-    "present": 2814,
+    "vote_events_total": 2934,
+    "present": 2865,
     "absent": 69,
     "name": "Miloslav Janulík",
     "given_names": [
@@ -4999,15 +4999,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9760665973,
+    "present_share": 0.9764826176,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6201.jpg"
     }
   },
   {
     "person_id": "psp:person:7016",
-    "vote_events_total": 2883,
-    "present": 2484,
+    "vote_events_total": 2934,
+    "present": 2535,
     "absent": 399,
     "name": "Miroslav Krejčí",
     "given_names": [
@@ -5036,15 +5036,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8616024974,
+    "present_share": 0.86400818,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7016.jpg"
     }
   },
   {
     "person_id": "psp:person:6688",
-    "vote_events_total": 2883,
-    "present": 2860,
+    "vote_events_total": 2934,
+    "present": 2911,
     "absent": 23,
     "name": "Miroslav Samaš",
     "given_names": [
@@ -5073,15 +5073,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9920221991,
+    "present_share": 0.9921608725,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6688.jpg"
     }
   },
   {
     "person_id": "psp:person:6064",
-    "vote_events_total": 2883,
-    "present": 2166,
+    "vote_events_total": 2934,
+    "present": 2217,
     "absent": 717,
     "name": "Miroslav Ševčík",
     "given_names": [
@@ -5110,16 +5110,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7513007284,
+    "present_share": 0.7556237219,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6064.jpg"
     }
   },
   {
     "person_id": "psp:person:7064",
-    "vote_events_total": 2883,
-    "present": 2647,
-    "absent": 236,
+    "vote_events_total": 2934,
+    "present": 2658,
+    "absent": 276,
     "name": "Miroslav Žbánek",
     "given_names": [
       "Miroslav"
@@ -5147,16 +5147,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9181408255,
+    "present_share": 0.9059304703,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7064.jpg"
     }
   },
   {
     "person_id": "psp:person:6994",
-    "vote_events_total": 2883,
-    "present": 2265,
-    "absent": 618,
+    "vote_events_total": 2934,
+    "present": 2278,
+    "absent": 656,
     "name": "Monika Brzesková",
     "given_names": [
       "Monika"
@@ -5184,15 +5184,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7856399584,
+    "present_share": 0.7764144513,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6994.jpg"
     }
   },
   {
     "person_id": "psp:person:7007",
-    "vote_events_total": 2883,
-    "present": 2679,
+    "vote_events_total": 2934,
+    "present": 2730,
     "absent": 204,
     "name": "Monika Hubíková",
     "given_names": [
@@ -5221,16 +5221,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9292403746,
+    "present_share": 0.9304703476,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7007.jpg"
     }
   },
   {
     "person_id": "psp:person:6475",
-    "vote_events_total": 2883,
-    "present": 2528,
-    "absent": 355,
+    "vote_events_total": 2934,
+    "present": 2575,
+    "absent": 359,
     "name": "Monika Oborná",
     "given_names": [
       "Monika"
@@ -5258,16 +5258,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8768643774,
+    "present_share": 0.8776414451,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6475.jpg"
     }
   },
   {
     "person_id": "psp:person:6473",
-    "vote_events_total": 2883,
-    "present": 2576,
-    "absent": 307,
+    "vote_events_total": 2934,
+    "present": 2615,
+    "absent": 319,
     "name": "Olga Richterová",
     "given_names": [
       "Olga"
@@ -5295,16 +5295,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.893513701,
+    "present_share": 0.8912747103,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6473.jpg"
     }
   },
   {
     "person_id": "psp:person:6623",
-    "vote_events_total": 2883,
-    "present": 2844,
-    "absent": 39,
+    "vote_events_total": 2934,
+    "present": 2894,
+    "absent": 40,
     "name": "Ondřej Babka",
     "given_names": [
       "Ondřej"
@@ -5332,16 +5332,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9864724246,
+    "present_share": 0.9863667348,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6623.jpg"
     }
   },
   {
     "person_id": "psp:person:7010",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 1935,
-    "absent": 948,
+    "absent": 999,
     "name": "Oto Klempíř",
     "given_names": [
       "Oto"
@@ -5369,15 +5369,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6711758585,
+    "present_share": 0.6595092025,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7010.jpg"
     }
   },
   {
     "person_id": "psp:person:7060",
-    "vote_events_total": 2883,
-    "present": 2865,
+    "vote_events_total": 2934,
+    "present": 2916,
     "absent": 18,
     "name": "Otto Vopěnka",
     "given_names": [
@@ -5406,15 +5406,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9937565036,
+    "present_share": 0.9938650307,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7060.jpg"
     }
   },
   {
     "person_id": "psp:person:6487",
-    "vote_events_total": 2883,
-    "present": 2523,
+    "vote_events_total": 2934,
+    "present": 2574,
     "absent": 360,
     "name": "Patrik Nacher",
     "given_names": [
@@ -5443,15 +5443,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8751300728,
+    "present_share": 0.8773006135,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6487.jpg"
     }
   },
   {
     "person_id": "psp:person:7031",
-    "vote_events_total": 2883,
-    "present": 2589,
+    "vote_events_total": 2934,
+    "present": 2640,
     "absent": 294,
     "name": "Patrik Pařil",
     "given_names": [
@@ -5480,15 +5480,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8980228928,
+    "present_share": 0.899795501,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7031.jpg"
     }
   },
   {
     "person_id": "psp:person:6988",
-    "vote_events_total": 2883,
-    "present": 2738,
+    "vote_events_total": 2934,
+    "present": 2789,
     "absent": 145,
     "name": "Pavel Bartoň",
     "given_names": [
@@ -5517,16 +5517,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9497051682,
+    "present_share": 0.9505794138,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6988.jpg"
     }
   },
   {
     "person_id": "psp:person:6603",
-    "vote_events_total": 2883,
-    "present": 1505,
-    "absent": 1378,
+    "vote_events_total": 2934,
+    "present": 1545,
+    "absent": 1389,
     "name": "Pavel Karpíšek",
     "given_names": [
       "Pavel"
@@ -5554,15 +5554,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.5220256677,
+    "present_share": 0.5265848671,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6603.jpg"
     }
   },
   {
     "person_id": "psp:person:7029",
-    "vote_events_total": 2883,
-    "present": 2495,
+    "vote_events_total": 2934,
+    "present": 2546,
     "absent": 388,
     "name": "Pavel Outrata",
     "given_names": [
@@ -5591,16 +5591,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8654179674,
+    "present_share": 0.8677573279,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7029.jpg"
     }
   },
   {
     "person_id": "psp:person:6520",
-    "vote_events_total": 2883,
-    "present": 2803,
-    "absent": 80,
+    "vote_events_total": 2934,
+    "present": 2843,
+    "absent": 91,
     "name": "Pavel Růžička",
     "given_names": [
       "Pavel"
@@ -5628,15 +5628,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9722511273,
+    "present_share": 0.9689843217,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6520.jpg"
     }
   },
   {
     "person_id": "psp:person:5226",
-    "vote_events_total": 2883,
-    "present": 1512,
+    "vote_events_total": 2934,
+    "present": 1563,
     "absent": 1371,
     "name": "Pavel Žáček",
     "given_names": [
@@ -5665,15 +5665,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.5244536941,
+    "present_share": 0.5327198364,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5226.jpg"
     }
   },
   {
     "person_id": "psp:person:6762",
-    "vote_events_total": 2883,
-    "present": 2141,
+    "vote_events_total": 2934,
+    "present": 2192,
     "absent": 742,
     "name": "Pavla Pivoňka Vaňková",
     "given_names": [
@@ -5702,16 +5702,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7426292057,
+    "present_share": 0.7471029312,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6762.jpg"
     }
   },
   {
     "person_id": "psp:person:346",
-    "vote_events_total": 2883,
-    "present": 2275,
-    "absent": 608,
+    "vote_events_total": 2934,
+    "present": 2314,
+    "absent": 620,
     "name": "Petr Bendl",
     "given_names": [
       "Petr"
@@ -5739,16 +5739,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7891085675,
+    "present_share": 0.7886843899,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i346.jpg"
     }
   },
   {
     "person_id": "psp:person:6074",
-    "vote_events_total": 2883,
-    "present": 1825,
-    "absent": 1058,
+    "vote_events_total": 2934,
+    "present": 1864,
+    "absent": 1070,
     "name": "Petr Fiala",
     "given_names": [
       "Petr"
@@ -5776,16 +5776,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6330211585,
+    "present_share": 0.6353101568,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6074.jpg"
     }
   },
   {
     "person_id": "psp:person:6881",
-    "vote_events_total": 2883,
-    "present": 2075,
-    "absent": 808,
+    "vote_events_total": 2934,
+    "present": 2115,
+    "absent": 819,
     "name": "Petr Hladík",
     "given_names": [
       "Petr"
@@ -5813,15 +5813,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7197363857,
+    "present_share": 0.7208588957,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6881.jpg"
     }
   },
   {
     "person_id": "psp:person:7014",
-    "vote_events_total": 2883,
-    "present": 2700,
+    "vote_events_total": 2934,
+    "present": 2751,
     "absent": 183,
     "name": "Petr Kowanda",
     "given_names": [
@@ -5850,7 +5850,7 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9365244537,
+    "present_share": 0.9376278119,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7014.jpg"
     }
@@ -5897,9 +5897,9 @@
   },
   {
     "person_id": "psp:person:7022",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 1502,
-    "absent": 1381,
+    "absent": 1432,
     "name": "Petr Macinka",
     "given_names": [
       "Petr"
@@ -5927,15 +5927,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.520985085,
+    "present_share": 0.511929107,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7022.jpg"
     }
   },
   {
     "person_id": "psp:person:6518",
-    "vote_events_total": 2883,
-    "present": 2691,
+    "vote_events_total": 2934,
+    "present": 2742,
     "absent": 192,
     "name": "Petr Sadovský",
     "given_names": [
@@ -5964,16 +5964,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9334027055,
+    "present_share": 0.9345603272,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6518.jpg"
     }
   },
   {
     "person_id": "psp:person:7045",
-    "vote_events_total": 2883,
-    "present": 2212,
-    "absent": 671,
+    "vote_events_total": 2934,
+    "present": 2223,
+    "absent": 711,
     "name": "Petr Sokol",
     "given_names": [
       "Petr"
@@ -6001,15 +6001,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7672563302,
+    "present_share": 0.7576687117,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7045.jpg"
     }
   },
   {
     "person_id": "psp:person:6490",
-    "vote_events_total": 2883,
-    "present": 2626,
+    "vote_events_total": 2934,
+    "present": 2677,
     "absent": 257,
     "name": "Petr Vrána",
     "given_names": [
@@ -6038,16 +6038,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9108567464,
+    "present_share": 0.9124062713,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6490.jpg"
     }
   },
   {
     "person_id": "psp:person:6508",
-    "vote_events_total": 2883,
-    "present": 2240,
-    "absent": 643,
+    "vote_events_total": 2934,
+    "present": 2290,
+    "absent": 644,
     "name": "Radek Koten",
     "given_names": [
       "Radek"
@@ -6075,16 +6075,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7769684357,
+    "present_share": 0.7805044308,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6508.jpg"
     }
   },
   {
     "person_id": "psp:person:6165",
-    "vote_events_total": 2883,
-    "present": 2248,
-    "absent": 635,
+    "vote_events_total": 2934,
+    "present": 2298,
+    "absent": 636,
     "name": "Radek Vondráček",
     "given_names": [
       "Radek"
@@ -6112,15 +6112,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7797433229,
+    "present_share": 0.7832310838,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6165.jpg"
     }
   },
   {
     "person_id": "psp:person:5459",
-    "vote_events_total": 2883,
-    "present": 2051,
+    "vote_events_total": 2934,
+    "present": 2102,
     "absent": 832,
     "name": "Radim Fiala",
     "given_names": [
@@ -6149,16 +6149,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7114117239,
+    "present_share": 0.7164280845,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i5459.jpg"
     }
   },
   {
     "person_id": "psp:person:6770",
-    "vote_events_total": 2883,
-    "present": 2559,
-    "absent": 324,
+    "vote_events_total": 2934,
+    "present": 2572,
+    "absent": 362,
     "name": "Renata Oulehlová",
     "given_names": [
       "Renata"
@@ -6186,15 +6186,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8876170656,
+    "present_share": 0.8766189502,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6770.jpg"
     }
   },
   {
     "person_id": "psp:person:7054",
-    "vote_events_total": 2883,
-    "present": 2433,
+    "vote_events_total": 2934,
+    "present": 2484,
     "absent": 450,
     "name": "Renata Vesecká",
     "given_names": [
@@ -6223,16 +6223,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8439125911,
+    "present_share": 0.8466257669,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7054.jpg"
     }
   },
   {
     "person_id": "psp:person:6793",
-    "vote_events_total": 2883,
-    "present": 1993,
-    "absent": 890,
+    "vote_events_total": 2934,
+    "present": 2043,
+    "absent": 891,
     "name": "Renáta Zajíčková",
     "given_names": [
       "Renáta"
@@ -6260,7 +6260,7 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6912937912,
+    "present_share": 0.6963190184,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6793.jpg"
     }
@@ -6307,8 +6307,8 @@
   },
   {
     "person_id": "psp:person:6509",
-    "vote_events_total": 2883,
-    "present": 2057,
+    "vote_events_total": 2934,
+    "present": 2108,
     "absent": 826,
     "name": "Robert Králíček",
     "given_names": [
@@ -6337,16 +6337,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7134928894,
+    "present_share": 0.7184730743,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6509.jpg"
     }
   },
   {
     "person_id": "psp:person:6549",
-    "vote_events_total": 2883,
-    "present": 1065,
-    "absent": 1818,
+    "vote_events_total": 2934,
+    "present": 1115,
+    "absent": 1819,
     "name": "Robert Plaga",
     "given_names": [
       "Robert"
@@ -6374,15 +6374,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.3694068678,
+    "present_share": 0.3800272665,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6549.jpg"
     }
   },
   {
     "person_id": "psp:person:6743",
-    "vote_events_total": 2883,
-    "present": 2806,
+    "vote_events_total": 2934,
+    "present": 2857,
     "absent": 77,
     "name": "Robert Stržínek",
     "given_names": [
@@ -6411,15 +6411,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.97329171,
+    "present_share": 0.9737559646,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6743.jpg"
     }
   },
   {
     "person_id": "psp:person:6215",
-    "vote_events_total": 2883,
-    "present": 2806,
+    "vote_events_total": 2934,
+    "present": 2857,
     "absent": 77,
     "name": "Roman Kubíček",
     "given_names": [
@@ -6448,7 +6448,7 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.97329171,
+    "present_share": 0.9737559646,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6215.jpg"
     }
@@ -6495,9 +6495,9 @@
   },
   {
     "person_id": "psp:person:6786",
-    "vote_events_total": 2883,
-    "present": 2408,
-    "absent": 475,
+    "vote_events_total": 2934,
+    "present": 2448,
+    "absent": 486,
     "name": "Róbert Teleky",
     "given_names": [
       "Róbert"
@@ -6525,15 +6525,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8352410683,
+    "present_share": 0.8343558282,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6786.jpg"
     }
   },
   {
     "person_id": "psp:person:7057",
-    "vote_events_total": 2883,
-    "present": 2284,
+    "vote_events_total": 2934,
+    "present": 2335,
     "absent": 599,
     "name": "Samuel Volpe",
     "given_names": [
@@ -6562,16 +6562,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7922303156,
+    "present_share": 0.7958418541,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7057.jpg"
     }
   },
   {
     "person_id": "psp:person:6451",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2306,
-    "absent": 577,
+    "absent": 628,
     "name": "Stanislav Fridrich",
     "given_names": [
       "Stanislav"
@@ -6599,15 +6599,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7998612556,
+    "present_share": 0.7859577369,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6451.jpg"
     }
   },
   {
     "person_id": "psp:person:6468",
-    "vote_events_total": 2883,
-    "present": 2770,
+    "vote_events_total": 2934,
+    "present": 2821,
     "absent": 113,
     "name": "Taťána Malá",
     "given_names": [
@@ -6636,16 +6636,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9608047173,
+    "present_share": 0.9614860259,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6468.jpg"
     }
   },
   {
     "person_id": "psp:person:6555",
-    "vote_events_total": 2883,
-    "present": 2167,
-    "absent": 716,
+    "vote_events_total": 2934,
+    "present": 2207,
+    "absent": 727,
     "name": "Tom Philipp",
     "given_names": [
       "Tom"
@@ -6673,15 +6673,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7516475893,
+    "present_share": 0.7522154056,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6555.jpg"
     }
   },
   {
     "person_id": "psp:person:6105",
-    "vote_events_total": 2883,
-    "present": 2595,
+    "vote_events_total": 2934,
+    "present": 2646,
     "absent": 288,
     "name": "Tomio Okamura",
     "given_names": [
@@ -6710,15 +6710,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9001040583,
+    "present_share": 0.9018404908,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6105.jpg"
     }
   },
   {
     "person_id": "psp:person:7001",
-    "vote_events_total": 2883,
-    "present": 2854,
+    "vote_events_total": 2934,
+    "present": 2905,
     "absent": 29,
     "name": "Tomáš Doležal",
     "given_names": [
@@ -6747,15 +6747,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9899410336,
+    "present_share": 0.9901158828,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7001.jpg"
     }
   },
   {
     "person_id": "psp:person:6756",
-    "vote_events_total": 2883,
-    "present": 2849,
+    "vote_events_total": 2934,
+    "present": 2900,
     "absent": 34,
     "name": "Tomáš Helebrant",
     "given_names": [
@@ -6784,16 +6784,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9882067291,
+    "present_share": 0.9884117246,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6756.jpg"
     }
   },
   {
     "person_id": "psp:person:6506",
-    "vote_events_total": 2883,
-    "present": 2576,
-    "absent": 307,
+    "vote_events_total": 2934,
+    "present": 2624,
+    "absent": 310,
     "name": "Tomáš Kohoutek",
     "given_names": [
       "Tomáš"
@@ -6821,16 +6821,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.893513701,
+    "present_share": 0.894342195,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6506.jpg"
     }
   },
   {
     "person_id": "psp:person:7051",
-    "vote_events_total": 2883,
-    "present": 2352,
-    "absent": 531,
+    "vote_events_total": 2934,
+    "present": 2362,
+    "absent": 572,
     "name": "Vendula Svobodová",
     "given_names": [
       "Vendula"
@@ -6858,15 +6858,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8158168574,
+    "present_share": 0.8050443081,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7051.jpg"
     }
   },
   {
     "person_id": "psp:person:7013",
-    "vote_events_total": 2883,
-    "present": 2448,
+    "vote_events_total": 2934,
+    "present": 2499,
     "absent": 435,
     "name": "Veronika Kovářová",
     "given_names": [
@@ -6895,15 +6895,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8491155047,
+    "present_share": 0.8517382413,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7013.jpg"
     }
   },
   {
     "person_id": "psp:person:7012",
-    "vote_events_total": 2883,
-    "present": 2629,
+    "vote_events_total": 2934,
+    "present": 2680,
     "absent": 254,
     "name": "Vladimír Kolek",
     "given_names": [
@@ -6932,16 +6932,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9118973292,
+    "present_share": 0.9134287662,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7012.jpg"
     }
   },
   {
     "person_id": "psp:person:7034",
-    "vote_events_total": 2883,
-    "present": 1786,
-    "absent": 1097,
+    "vote_events_total": 2934,
+    "present": 1788,
+    "absent": 1146,
     "name": "Vladimír Pikora",
     "given_names": [
       "Vladimír"
@@ -6969,15 +6969,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6194935831,
+    "present_share": 0.609406953,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7034.jpg"
     }
   },
   {
     "person_id": "psp:person:7066",
-    "vote_events_total": 2881,
-    "present": 2872,
+    "vote_events_total": 2932,
+    "present": 2923,
     "absent": 9,
     "name": "Vlastimil Hebr",
     "given_names": [
@@ -7006,15 +7006,15 @@
         "since": "2025-11-03"
       }
     ],
-    "present_share": 0.9968760847,
+    "present_share": 0.9969304229,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7066.jpg"
     }
   },
   {
     "person_id": "psp:person:6482",
-    "vote_events_total": 2883,
-    "present": 2059,
+    "vote_events_total": 2934,
+    "present": 2110,
     "absent": 824,
     "name": "Vlastimil Válek",
     "given_names": [
@@ -7043,15 +7043,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7141866112,
+    "present_share": 0.7191547376,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6482.jpg"
     }
   },
   {
     "person_id": "psp:person:7017",
-    "vote_events_total": 2883,
-    "present": 1825,
+    "vote_events_total": 2934,
+    "present": 1876,
     "absent": 1058,
     "name": "Vojtěch Krňanský",
     "given_names": [
@@ -7080,16 +7080,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6330211585,
+    "present_share": 0.6394001363,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7017.jpg"
     }
   },
   {
     "person_id": "psp:person:6486",
-    "vote_events_total": 2883,
-    "present": 1971,
-    "absent": 912,
+    "vote_events_total": 2934,
+    "present": 2020,
+    "absent": 914,
     "name": "Vojtěch Munzar",
     "given_names": [
       "Vojtěch"
@@ -7117,16 +7117,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6836628512,
+    "present_share": 0.6884798909,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6486.jpg"
     }
   },
   {
     "person_id": "psp:person:7036",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2476,
-    "absent": 407,
+    "absent": 458,
     "name": "Václav Pláteník",
     "given_names": [
       "Václav"
@@ -7154,16 +7154,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8588276101,
+    "present_share": 0.8438991138,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7036.jpg"
     }
   },
   {
     "person_id": "psp:person:7053",
-    "vote_events_total": 2883,
-    "present": 2412,
-    "absent": 471,
+    "vote_events_total": 2934,
+    "present": 2425,
+    "absent": 509,
     "name": "Václav Trojan",
     "given_names": [
       "Václav"
@@ -7191,16 +7191,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.836628512,
+    "present_share": 0.8265167007,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7053.jpg"
     }
   },
   {
     "person_id": "psp:person:6524",
-    "vote_events_total": 2883,
-    "present": 1789,
-    "absent": 1094,
+    "vote_events_total": 2934,
+    "present": 1828,
+    "absent": 1106,
     "name": "Vít Rakušan",
     "given_names": [
       "Vít"
@@ -7228,15 +7228,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6205341658,
+    "present_share": 0.6230402181,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6524.jpg"
     }
   },
   {
     "person_id": "psp:person:7039",
-    "vote_events_total": 2883,
-    "present": 2443,
+    "vote_events_total": 2934,
+    "present": 2494,
     "absent": 440,
     "name": "Vítězslav Schrek",
     "given_names": [
@@ -7265,16 +7265,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8473812001,
+    "present_share": 0.8500340832,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7039.jpg"
     }
   },
   {
     "person_id": "psp:person:6254",
-    "vote_events_total": 2883,
+    "vote_events_total": 2934,
     "present": 2677,
-    "absent": 206,
+    "absent": 257,
     "name": "Věra Adámková",
     "given_names": [
       "Věra"
@@ -7302,16 +7302,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9285466528,
+    "present_share": 0.9124062713,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6254.jpg"
     }
   },
   {
     "person_id": "psp:person:6214",
-    "vote_events_total": 2883,
-    "present": 2423,
-    "absent": 460,
+    "vote_events_total": 2934,
+    "present": 2463,
+    "absent": 471,
     "name": "Věra Kovářová",
     "given_names": [
       "Věra"
@@ -7339,16 +7339,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.840443982,
+    "present_share": 0.8394683027,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6214.jpg"
     }
   },
   {
     "person_id": "psp:person:7008",
-    "vote_events_total": 2883,
-    "present": 2336,
-    "absent": 547,
+    "vote_events_total": 2934,
+    "present": 2347,
+    "absent": 587,
     "name": "Zdena Kašparová",
     "given_names": [
       "Zdena"
@@ -7376,15 +7376,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8102670829,
+    "present_share": 0.7999318337,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7008.jpg"
     }
   },
   {
     "person_id": "psp:person:6804",
-    "vote_events_total": 2883,
-    "present": 1812,
+    "vote_events_total": 2934,
+    "present": 1863,
     "absent": 1071,
     "name": "Zdenka Němečková Crkvenjaš",
     "given_names": [
@@ -7413,16 +7413,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.6285119667,
+    "present_share": 0.6349693252,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6804.jpg"
     }
   },
   {
     "person_id": "psp:person:6552",
-    "vote_events_total": 2883,
-    "present": 2181,
-    "absent": 702,
+    "vote_events_total": 2934,
+    "present": 2221,
+    "absent": 713,
     "name": "Zdeněk Hřib",
     "given_names": [
       "Zdeněk"
@@ -7450,15 +7450,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.756503642,
+    "present_share": 0.7569870484,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6552.jpg"
     }
   },
   {
     "person_id": "psp:person:6992",
-    "vote_events_total": 2883,
-    "present": 2463,
+    "vote_events_total": 2934,
+    "present": 2514,
     "absent": 420,
     "name": "Zdeňka Blišťanová",
     "given_names": [
@@ -7487,16 +7487,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.8543184183,
+    "present_share": 0.8568507157,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6992.jpg"
     }
   },
   {
     "person_id": "psp:person:6467",
-    "vote_events_total": 2883,
-    "present": 1583,
-    "absent": 1300,
+    "vote_events_total": 2934,
+    "present": 1633,
+    "absent": 1301,
     "name": "Zuzana Majerová",
     "given_names": [
       "Zuzana"
@@ -7524,15 +7524,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.5490808186,
+    "present_share": 0.5565780504,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6467.jpg"
     }
   },
   {
     "person_id": "psp:person:7040",
-    "vote_events_total": 2883,
-    "present": 2086,
+    "vote_events_total": 2934,
+    "present": 2137,
     "absent": 797,
     "name": "Zuzana Mrázová",
     "given_names": [
@@ -7561,15 +7561,15 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7235518557,
+    "present_share": 0.7283571915,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7040.jpg"
     }
   },
   {
     "person_id": "psp:person:6474",
-    "vote_events_total": 2883,
-    "present": 2857,
+    "vote_events_total": 2934,
+    "present": 2908,
     "absent": 26,
     "name": "Zuzana Ožanová",
     "given_names": [
@@ -7598,16 +7598,16 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.9909816164,
+    "present_share": 0.9911383776,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i6474.jpg"
     }
   },
   {
     "person_id": "psp:person:7043",
-    "vote_events_total": 2883,
-    "present": 2110,
-    "absent": 773,
+    "vote_events_total": 2934,
+    "present": 2160,
+    "absent": 774,
     "name": "Štěpán Slovák",
     "given_names": [
       "Štěpán"
@@ -7635,7 +7635,7 @@
         "since": "2025-10-04"
       }
     ],
-    "present_share": 0.7318765175,
+    "present_share": 0.736196319,
     "extras": {
       "image": "https://www.psp.cz/eknih/cdrom/2025ps/eknih/2025ps/poslanci/i7043.jpg"
     }

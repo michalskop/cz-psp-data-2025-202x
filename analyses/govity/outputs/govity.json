@@ -1,9 +1,9 @@
 [
   {
     "person_id": "psp:person:6491",
-    "govity_total": 2110,
-    "govity_possible": 2127,
-    "govity": 0.992008,
+    "govity_total": 2147,
+    "govity_possible": 2164,
+    "govity": 0.992144,
     "name": "Adam Vojtěch",
     "given_names": [
       "Adam"
@@ -38,9 +38,9 @@
   },
   {
     "person_id": "psp:person:6997",
-    "govity_total": 880,
-    "govity_possible": 1981,
-    "govity": 0.44422,
+    "govity_total": 911,
+    "govity_possible": 2031,
+    "govity": 0.448548,
     "name": "Adriana Chochelová",
     "given_names": [
       "Adriana"
@@ -75,9 +75,9 @@
   },
   {
     "person_id": "psp:person:6545",
-    "govity_total": 1786,
-    "govity_possible": 1802,
-    "govity": 0.991121,
+    "govity_total": 1798,
+    "govity_possible": 1814,
+    "govity": 0.99118,
     "name": "Alena Schillerová",
     "given_names": [
       "Alena"
@@ -112,9 +112,9 @@
   },
   {
     "person_id": "psp:person:6463",
-    "govity_total": 2030,
-    "govity_possible": 2036,
-    "govity": 0.997053,
+    "govity_total": 2081,
+    "govity_possible": 2087,
+    "govity": 0.997125,
     "name": "Aleš Juchelka",
     "given_names": [
       "Aleš"
@@ -149,9 +149,9 @@
   },
   {
     "person_id": "psp:person:6905",
-    "govity_total": 728,
-    "govity_possible": 1781,
-    "govity": 0.408759,
+    "govity_total": 734,
+    "govity_possible": 1793,
+    "govity": 0.40937,
     "name": "Andrea Hoffmannová",
     "given_names": [
       "Andrea"
@@ -260,9 +260,9 @@
   },
   {
     "person_id": "psp:person:7035",
-    "govity_total": 1037,
-    "govity_possible": 2277,
-    "govity": 0.455424,
+    "govity_total": 1066,
+    "govity_possible": 2326,
+    "govity": 0.458298,
     "name": "Barbora Pipášová",
     "given_names": [
       "Barbora"
@@ -297,9 +297,9 @@
   },
   {
     "person_id": "psp:person:7038",
-    "govity_total": 2795,
-    "govity_possible": 2812,
-    "govity": 0.993954,
+    "govity_total": 2846,
+    "govity_possible": 2863,
+    "govity": 0.994062,
     "name": "Barbora Rázga",
     "given_names": [
       "Barbora"
@@ -334,9 +334,9 @@
   },
   {
     "person_id": "psp:person:6788",
-    "govity_total": 1072,
-    "govity_possible": 2325,
-    "govity": 0.461075,
+    "govity_total": 1111,
+    "govity_possible": 2364,
+    "govity": 0.469966,
     "name": "Barbora Urbanová",
     "given_names": [
       "Barbora"
@@ -371,9 +371,9 @@
   },
   {
     "person_id": "psp:person:6998",
-    "govity_total": 1094,
-    "govity_possible": 2257,
-    "govity": 0.484714,
+    "govity_total": 1123,
+    "govity_possible": 2296,
+    "govity": 0.489111,
     "name": "Benjamin Činčila",
     "given_names": [
       "Benjamin"
@@ -408,9 +408,9 @@
   },
   {
     "person_id": "psp:person:6780",
-    "govity_total": 2292,
-    "govity_possible": 2304,
-    "govity": 0.994792,
+    "govity_total": 2332,
+    "govity_possible": 2344,
+    "govity": 0.994881,
     "name": "Berenika Peštová",
     "given_names": [
       "Berenika"
@@ -445,9 +445,9 @@
   },
   {
     "person_id": "psp:person:7028",
-    "govity_total": 1125,
-    "govity_possible": 2467,
-    "govity": 0.456019,
+    "govity_total": 1158,
+    "govity_possible": 2518,
+    "govity": 0.459889,
     "name": "Bohuslav Niemiec",
     "given_names": [
       "Bohuslav"
@@ -482,9 +482,9 @@
   },
   {
     "person_id": "psp:person:5512",
-    "govity_total": 2594,
-    "govity_possible": 2642,
-    "govity": 0.981832,
+    "govity_total": 2640,
+    "govity_possible": 2691,
+    "govity": 0.981048,
     "name": "Boris Šťastný",
     "given_names": [
       "Boris"
@@ -519,9 +519,9 @@
   },
   {
     "person_id": "psp:person:6209",
-    "govity_total": 2422,
-    "govity_possible": 2431,
-    "govity": 0.996298,
+    "govity_total": 2471,
+    "govity_possible": 2481,
+    "govity": 0.995969,
     "name": "David Kasal",
     "given_names": [
       "David"
@@ -556,9 +556,9 @@
   },
   {
     "person_id": "psp:person:6527",
-    "govity_total": 2311,
-    "govity_possible": 2327,
-    "govity": 0.993124,
+    "govity_total": 2350,
+    "govity_possible": 2366,
+    "govity": 0.993238,
     "name": "David Pražák",
     "given_names": [
       "David"
@@ -594,9 +594,9 @@
   },
   {
     "person_id": "psp:person:6484",
-    "govity_total": 2779,
-    "govity_possible": 2792,
-    "govity": 0.995344,
+    "govity_total": 2830,
+    "govity_possible": 2843,
+    "govity": 0.995427,
     "name": "David Štolpa",
     "given_names": [
       "David"
@@ -631,9 +631,9 @@
   },
   {
     "person_id": "psp:person:7000",
-    "govity_total": 2478,
-    "govity_possible": 2497,
-    "govity": 0.992391,
+    "govity_total": 2529,
+    "govity_possible": 2548,
+    "govity": 0.992543,
     "name": "Denis Doksanský",
     "given_names": [
       "Denis"
@@ -668,9 +668,9 @@
   },
   {
     "person_id": "psp:person:6991",
-    "govity_total": 2788,
-    "govity_possible": 2813,
-    "govity": 0.991113,
+    "govity_total": 2838,
+    "govity_possible": 2864,
+    "govity": 0.990922,
     "name": "Drahomír Blažej",
     "given_names": [
       "Drahomír"
@@ -705,9 +705,9 @@
   },
   {
     "person_id": "psp:person:6782",
-    "govity_total": 2783,
-    "govity_possible": 2821,
-    "govity": 0.98653,
+    "govity_total": 2834,
+    "govity_possible": 2872,
+    "govity": 0.986769,
     "name": "Drahoslav Ryba",
     "given_names": [
       "Drahoslav"
@@ -742,9 +742,9 @@
   },
   {
     "person_id": "psp:person:6766",
-    "govity_total": 1095,
-    "govity_possible": 2453,
-    "govity": 0.446392,
+    "govity_total": 1101,
+    "govity_possible": 2465,
+    "govity": 0.446653,
     "name": "Eliška Olšáková",
     "given_names": [
       "Eliška"
@@ -779,9 +779,9 @@
   },
   {
     "person_id": "psp:person:7061",
-    "govity_total": 1209,
-    "govity_possible": 2681,
-    "govity": 0.450951,
+    "govity_total": 1240,
+    "govity_possible": 2730,
+    "govity": 0.454212,
     "name": "Ester Weimerová",
     "given_names": [
       "Ester"
@@ -816,9 +816,9 @@
   },
   {
     "person_id": "psp:person:6727",
-    "govity_total": 756,
-    "govity_possible": 1642,
-    "govity": 0.460414,
+    "govity_total": 775,
+    "govity_possible": 1681,
+    "govity": 0.461035,
     "name": "Eva Decroix",
     "given_names": [
       "Eva"
@@ -853,9 +853,9 @@
   },
   {
     "person_id": "psp:person:6457",
-    "govity_total": 2793,
-    "govity_possible": 2805,
-    "govity": 0.995722,
+    "govity_total": 2844,
+    "govity_possible": 2856,
+    "govity": 0.995798,
     "name": "Eva Fialová",
     "given_names": [
       "Eva"
@@ -890,9 +890,9 @@
   },
   {
     "person_id": "psp:person:7046",
-    "govity_total": 1094,
-    "govity_possible": 2394,
-    "govity": 0.456976,
+    "govity_total": 1122,
+    "govity_possible": 2434,
+    "govity": 0.46097,
     "name": "Eva Šrámková",
     "given_names": [
       "Eva"
@@ -927,9 +927,9 @@
   },
   {
     "person_id": "psp:person:7059",
-    "govity_total": 1655,
-    "govity_possible": 1685,
-    "govity": 0.982196,
+    "govity_total": 1695,
+    "govity_possible": 1725,
+    "govity": 0.982609,
     "name": "Filip Turek",
     "given_names": [
       "Filip"
@@ -964,9 +964,9 @@
   },
   {
     "person_id": "psp:person:6995",
-    "govity_total": 2838,
-    "govity_possible": 2860,
-    "govity": 0.992308,
+    "govity_total": 2889,
+    "govity_possible": 2911,
+    "govity": 0.992442,
     "name": "František Bureš",
     "given_names": [
       "František"
@@ -1001,9 +1001,9 @@
   },
   {
     "person_id": "psp:person:6409",
-    "govity_total": 2856,
-    "govity_possible": 2870,
-    "govity": 0.995122,
+    "govity_total": 2907,
+    "govity_possible": 2921,
+    "govity": 0.995207,
     "name": "František Petrtýl",
     "given_names": [
       "František"
@@ -1038,9 +1038,9 @@
   },
   {
     "person_id": "psp:person:7052",
-    "govity_total": 1055,
-    "govity_possible": 2311,
-    "govity": 0.456512,
+    "govity_total": 1090,
+    "govity_possible": 2362,
+    "govity": 0.461473,
     "name": "František Talíř",
     "given_names": [
       "František"
@@ -1075,9 +1075,9 @@
   },
   {
     "person_id": "psp:person:7041",
-    "govity_total": 2550,
-    "govity_possible": 2569,
-    "govity": 0.992604,
+    "govity_total": 2601,
+    "govity_possible": 2620,
+    "govity": 0.992748,
     "name": "Gabriela Sedláčková",
     "given_names": [
       "Gabriela"
@@ -1113,8 +1113,8 @@
   {
     "person_id": "psp:person:7049",
     "govity_total": 1077,
-    "govity_possible": 2347,
-    "govity": 0.458884,
+    "govity_possible": 2348,
+    "govity": 0.458688,
     "name": "Gabriela Svárovská",
     "given_names": [
       "Gabriela"
@@ -1149,9 +1149,9 @@
   },
   {
     "person_id": "psp:person:6986",
-    "govity_total": 1050,
-    "govity_possible": 2284,
-    "govity": 0.45972,
+    "govity_total": 1078,
+    "govity_possible": 2324,
+    "govity": 0.463855,
     "name": "Hana Ančincová",
     "given_names": [
       "Hana"
@@ -1186,9 +1186,9 @@
   },
   {
     "person_id": "psp:person:6769",
-    "govity_total": 880,
-    "govity_possible": 1928,
-    "govity": 0.456432,
+    "govity_total": 909,
+    "govity_possible": 1968,
+    "govity": 0.46189,
     "name": "Hayato Okamura",
     "given_names": [
       "Hayato"
@@ -1223,9 +1223,9 @@
   },
   {
     "person_id": "psp:person:5943",
-    "govity_total": 1105,
-    "govity_possible": 2325,
-    "govity": 0.475269,
+    "govity_total": 1134,
+    "govity_possible": 2365,
+    "govity": 0.479493,
     "name": "Helena Langšádlová",
     "given_names": [
       "Helena"
@@ -1260,9 +1260,9 @@
   },
   {
     "person_id": "psp:person:6168",
-    "govity_total": 1881,
-    "govity_possible": 1900,
-    "govity": 0.99,
+    "govity_total": 1920,
+    "govity_possible": 1940,
+    "govity": 0.989691,
     "name": "Helena Válková",
     "given_names": [
       "Helena"
@@ -1297,9 +1297,9 @@
   },
   {
     "person_id": "psp:person:6738",
-    "govity_total": 2138,
-    "govity_possible": 2153,
-    "govity": 0.993033,
+    "govity_total": 2189,
+    "govity_possible": 2204,
+    "govity": 0.993194,
     "name": "Hubert Lang",
     "given_names": [
       "Hubert"
@@ -1334,9 +1334,9 @@
   },
   {
     "person_id": "psp:person:6758",
-    "govity_total": 2712,
-    "govity_possible": 2731,
-    "govity": 0.993043,
+    "govity_total": 2762,
+    "govity_possible": 2782,
+    "govity": 0.992811,
     "name": "Igor Hendrych",
     "given_names": [
       "Igor"
@@ -1371,9 +1371,9 @@
   },
   {
     "person_id": "psp:person:6996",
-    "govity_total": 2115,
-    "govity_possible": 2143,
-    "govity": 0.986934,
+    "govity_total": 2164,
+    "govity_possible": 2194,
+    "govity": 0.986326,
     "name": "Igor Červený",
     "given_names": [
       "Igor"
@@ -1408,9 +1408,9 @@
   },
   {
     "person_id": "psp:person:7003",
-    "govity_total": 986,
-    "govity_possible": 2144,
-    "govity": 0.459888,
+    "govity_total": 1016,
+    "govity_possible": 2193,
+    "govity": 0.463292,
     "name": "Irena Ferčíková Konečná",
     "given_names": [
       "Irena"
@@ -1482,9 +1482,9 @@
   },
   {
     "person_id": "psp:person:5700",
-    "govity_total": 1007,
-    "govity_possible": 1987,
-    "govity": 0.506794,
+    "govity_total": 1026,
+    "govity_possible": 2027,
+    "govity": 0.506167,
     "name": "Ivan Adamec",
     "given_names": [
       "Ivan"
@@ -1519,9 +1519,9 @@
   },
   {
     "person_id": "psp:person:6433",
-    "govity_total": 868,
-    "govity_possible": 2014,
-    "govity": 0.430983,
+    "govity_total": 897,
+    "govity_possible": 2053,
+    "govity": 0.436922,
     "name": "Ivan Bartoš",
     "given_names": [
       "Ivan"
@@ -1556,9 +1556,9 @@
   },
   {
     "person_id": "psp:person:6732",
-    "govity_total": 2777,
-    "govity_possible": 2783,
-    "govity": 0.997844,
+    "govity_total": 2828,
+    "govity_possible": 2834,
+    "govity": 0.997883,
     "name": "Ivana Mádlová",
     "given_names": [
       "Ivana"
@@ -1593,9 +1593,9 @@
   },
   {
     "person_id": "psp:person:6459",
-    "govity_total": 1332,
-    "govity_possible": 2587,
-    "govity": 0.514882,
+    "govity_total": 1355,
+    "govity_possible": 2638,
+    "govity": 0.513647,
     "name": "Jakub Janda",
     "given_names": [
       "Jakub"
@@ -1667,9 +1667,9 @@
   },
   {
     "person_id": "psp:person:6178",
-    "govity_total": 911,
-    "govity_possible": 1909,
-    "govity": 0.477213,
+    "govity_total": 944,
+    "govity_possible": 1958,
+    "govity": 0.482125,
     "name": "Jan Bartošek",
     "given_names": [
       "Jan"
@@ -1704,9 +1704,9 @@
   },
   {
     "person_id": "psp:person:5379",
-    "govity_total": 979,
-    "govity_possible": 2032,
-    "govity": 0.481791,
+    "govity_total": 999,
+    "govity_possible": 2072,
+    "govity": 0.482143,
     "name": "Jan Bauer",
     "given_names": [
       "Jan"
@@ -1741,9 +1741,9 @@
   },
   {
     "person_id": "psp:person:6722",
-    "govity_total": 1222,
-    "govity_possible": 2641,
-    "govity": 0.462704,
+    "govity_total": 1253,
+    "govity_possible": 2692,
+    "govity": 0.465453,
     "name": "Jan Berki",
     "given_names": [
       "Jan"
@@ -1778,9 +1778,9 @@
   },
   {
     "person_id": "psp:person:5899",
-    "govity_total": 1004,
-    "govity_possible": 2210,
-    "govity": 0.454299,
+    "govity_total": 1028,
+    "govity_possible": 2259,
+    "govity": 0.455069,
     "name": "Jan Bureš",
     "given_names": [
       "Jan"
@@ -1815,9 +1815,9 @@
   },
   {
     "person_id": "psp:person:6455",
-    "govity_total": 2154,
-    "govity_possible": 2201,
-    "govity": 0.978646,
+    "govity_total": 2205,
+    "govity_possible": 2252,
+    "govity": 0.97913,
     "name": "Jan Hrnčíř",
     "given_names": [
       "Jan"
@@ -1852,9 +1852,9 @@
   },
   {
     "person_id": "psp:person:6687",
-    "govity_total": 1073,
-    "govity_possible": 2554,
-    "govity": 0.420125,
+    "govity_total": 1107,
+    "govity_possible": 2605,
+    "govity": 0.424952,
     "name": "Jan Jakob",
     "given_names": [
       "Jan"
@@ -1889,9 +1889,9 @@
   },
   {
     "person_id": "psp:person:6537",
-    "govity_total": 886,
-    "govity_possible": 1895,
-    "govity": 0.467546,
+    "govity_total": 910,
+    "govity_possible": 1945,
+    "govity": 0.467866,
     "name": "Jan Lipavský",
     "given_names": [
       "Jan"
@@ -1926,9 +1926,9 @@
   },
   {
     "person_id": "psp:person:7030",
-    "govity_total": 872,
-    "govity_possible": 1854,
-    "govity": 0.470334,
+    "govity_total": 901,
+    "govity_possible": 1894,
+    "govity": 0.475713,
     "name": "Jan Papajanovský",
     "given_names": [
       "Jan"
@@ -1963,9 +1963,9 @@
   },
   {
     "person_id": "psp:person:6500",
-    "govity_total": 2357,
-    "govity_possible": 2364,
-    "govity": 0.997039,
+    "govity_total": 2407,
+    "govity_possible": 2415,
+    "govity": 0.996687,
     "name": "Jan Richter",
     "given_names": [
       "Jan"
@@ -2000,9 +2000,9 @@
   },
   {
     "person_id": "psp:person:6418",
-    "govity_total": 1089,
-    "govity_possible": 2201,
-    "govity": 0.494775,
+    "govity_total": 1103,
+    "govity_possible": 2238,
+    "govity": 0.492851,
     "name": "Jan Skopeček",
     "given_names": [
       "Jan"
@@ -2074,9 +2074,9 @@
   },
   {
     "person_id": "psp:person:6783",
-    "govity_total": 2257,
-    "govity_possible": 2304,
-    "govity": 0.979601,
+    "govity_total": 2296,
+    "govity_possible": 2343,
+    "govity": 0.97994,
     "name": "Jan Síla",
     "given_names": [
       "Jan"
@@ -2111,9 +2111,9 @@
   },
   {
     "person_id": "psp:person:6719",
-    "govity_total": 878,
-    "govity_possible": 1836,
-    "govity": 0.478214,
+    "govity_total": 902,
+    "govity_possible": 1887,
+    "govity": 0.478007,
     "name": "Jana Bačíková",
     "given_names": [
       "Jana"
@@ -2148,9 +2148,9 @@
   },
   {
     "person_id": "psp:person:6723",
-    "govity_total": 2222,
-    "govity_possible": 2232,
-    "govity": 0.99552,
+    "govity_total": 2237,
+    "govity_possible": 2247,
+    "govity": 0.99555,
     "name": "Jana Berkovcová",
     "given_names": [
       "Jana"
@@ -2185,9 +2185,9 @@
   },
   {
     "person_id": "psp:person:7068",
-    "govity_total": 2805,
-    "govity_possible": 2810,
-    "govity": 0.998221,
+    "govity_total": 2855,
+    "govity_possible": 2860,
+    "govity": 0.998252,
     "name": "Jana Demjanová",
     "given_names": [
       "Jana"
@@ -2222,9 +2222,9 @@
   },
   {
     "person_id": "psp:person:7004",
-    "govity_total": 940,
-    "govity_possible": 2041,
-    "govity": 0.460559,
+    "govity_total": 969,
+    "govity_possible": 2081,
+    "govity": 0.465642,
     "name": "Jana Filipovičová",
     "given_names": [
       "Jana"
@@ -2259,9 +2259,9 @@
   },
   {
     "person_id": "psp:person:6753",
-    "govity_total": 2842,
-    "govity_possible": 2857,
-    "govity": 0.99475,
+    "govity_total": 2893,
+    "govity_possible": 2908,
+    "govity": 0.994842,
     "name": "Jana Hanzlíková",
     "given_names": [
       "Jana"
@@ -2296,9 +2296,9 @@
   },
   {
     "person_id": "psp:person:6466",
-    "govity_total": 953,
-    "govity_possible": 2116,
-    "govity": 0.450378,
+    "govity_total": 983,
+    "govity_possible": 2165,
+    "govity": 0.454042,
     "name": "Jana Krutáková",
     "given_names": [
       "Jana"
@@ -2333,9 +2333,9 @@
   },
   {
     "person_id": "psp:person:7025",
-    "govity_total": 2633,
-    "govity_possible": 2645,
-    "govity": 0.995463,
+    "govity_total": 2684,
+    "govity_possible": 2696,
+    "govity": 0.995549,
     "name": "Jana Murová",
     "given_names": [
       "Jana"
@@ -2370,9 +2370,9 @@
   },
   {
     "person_id": "psp:person:6225",
-    "govity_total": 2145,
-    "govity_possible": 2162,
-    "govity": 0.992137,
+    "govity_total": 2196,
+    "govity_possible": 2213,
+    "govity": 0.992318,
     "name": "Jana Pastuchová",
     "given_names": [
       "Jana"
@@ -2407,9 +2407,9 @@
   },
   {
     "person_id": "psp:person:7032",
-    "govity_total": 987,
-    "govity_possible": 2323,
-    "govity": 0.424882,
+    "govity_total": 1019,
+    "govity_possible": 2374,
+    "govity": 0.429233,
     "name": "Jana Patková",
     "given_names": [
       "Jana"
@@ -2444,9 +2444,9 @@
   },
   {
     "person_id": "psp:person:5903",
-    "govity_total": 916,
-    "govity_possible": 1842,
-    "govity": 0.497286,
+    "govity_total": 936,
+    "govity_possible": 1882,
+    "govity": 0.497343,
     "name": "Jana Černochová",
     "given_names": [
       "Jana"
@@ -2481,9 +2481,9 @@
   },
   {
     "person_id": "psp:person:6190",
-    "govity_total": 1916,
-    "govity_possible": 1924,
-    "govity": 0.995842,
+    "govity_total": 1955,
+    "govity_possible": 1964,
+    "govity": 0.995418,
     "name": "Jaroslav Faltýnek",
     "given_names": [
       "Jaroslav"
@@ -2518,9 +2518,9 @@
   },
   {
     "person_id": "psp:person:5911",
-    "govity_total": 2049,
-    "govity_possible": 2118,
-    "govity": 0.967422,
+    "govity_total": 2098,
+    "govity_possible": 2168,
+    "govity": 0.967712,
     "name": "Jaroslav Foldyna",
     "given_names": [
       "Jaroslav"
@@ -2555,9 +2555,9 @@
   },
   {
     "person_id": "psp:person:7037",
-    "govity_total": 1894,
-    "govity_possible": 1929,
-    "govity": 0.981856,
+    "govity_total": 1928,
+    "govity_possible": 1963,
+    "govity": 0.98217,
     "name": "Jindřich Rajchl",
     "given_names": [
       "Jindřich"
@@ -2592,9 +2592,9 @@
   },
   {
     "person_id": "psp:person:7056",
-    "govity_total": 2336,
-    "govity_possible": 2348,
-    "govity": 0.994889,
+    "govity_total": 2387,
+    "govity_possible": 2399,
+    "govity": 0.994998,
     "name": "Jitka Volfová",
     "given_names": [
       "Jitka"
@@ -2629,9 +2629,9 @@
   },
   {
     "person_id": "psp:person:7009",
-    "govity_total": 2789,
-    "govity_possible": 2806,
-    "govity": 0.993942,
+    "govity_total": 2840,
+    "govity_possible": 2857,
+    "govity": 0.99405,
     "name": "Jiřina Klčová",
     "given_names": [
       "Jiřina"
@@ -2666,9 +2666,9 @@
   },
   {
     "person_id": "psp:person:6987",
-    "govity_total": 2432,
-    "govity_possible": 2460,
-    "govity": 0.988618,
+    "govity_total": 2483,
+    "govity_possible": 2511,
+    "govity": 0.988849,
     "name": "Jiří Barták",
     "given_names": [
       "Jiří"
@@ -2703,9 +2703,9 @@
   },
   {
     "person_id": "psp:person:6993",
-    "govity_total": 2671,
-    "govity_possible": 2725,
-    "govity": 0.980183,
+    "govity_total": 2707,
+    "govity_possible": 2761,
+    "govity": 0.980442,
     "name": "Jiří Bouška",
     "given_names": [
       "Jiří"
@@ -2740,9 +2740,9 @@
   },
   {
     "person_id": "psp:person:6755",
-    "govity_total": 853,
-    "govity_possible": 1913,
-    "govity": 0.445896,
+    "govity_total": 872,
+    "govity_possible": 1952,
+    "govity": 0.446721,
     "name": "Jiří Havránek",
     "given_names": [
       "Jiří"
@@ -2814,9 +2814,9 @@
   },
   {
     "person_id": "psp:person:7108",
-    "govity_total": 1348,
-    "govity_possible": 1348,
-    "govity": 1.0,
+    "govity_total": 1398,
+    "govity_possible": 1399,
+    "govity": 0.999285,
     "name": "Jiří Kotlík",
     "given_names": [
       "Jiří"
@@ -2851,9 +2851,9 @@
   },
   {
     "person_id": "psp:person:6534",
-    "govity_total": 2428,
-    "govity_possible": 2445,
-    "govity": 0.993047,
+    "govity_total": 2479,
+    "govity_possible": 2496,
+    "govity": 0.993189,
     "name": "Jiří Mašek",
     "given_names": [
       "Jiří"
@@ -2888,9 +2888,9 @@
   },
   {
     "person_id": "psp:person:7067",
-    "govity_total": 2819,
-    "govity_possible": 2835,
-    "govity": 0.994356,
+    "govity_total": 2870,
+    "govity_possible": 2886,
+    "govity": 0.994456,
     "name": "Jiří Penc",
     "given_names": [
       "Jiří"
@@ -2925,9 +2925,9 @@
   },
   {
     "person_id": "psp:person:5273",
-    "govity_total": 928,
-    "govity_possible": 2147,
-    "govity": 0.432231,
+    "govity_total": 956,
+    "govity_possible": 2186,
+    "govity": 0.437328,
     "name": "Jiří Pospíšil",
     "given_names": [
       "Jiří"
@@ -2962,9 +2962,9 @@
   },
   {
     "person_id": "psp:person:6515",
-    "govity_total": 2532,
-    "govity_possible": 2535,
-    "govity": 0.998817,
+    "govity_total": 2572,
+    "govity_possible": 2575,
+    "govity": 0.998835,
     "name": "Jiří Strýček",
     "given_names": [
       "Jiří"
@@ -2999,9 +2999,9 @@
   },
   {
     "person_id": "psp:person:7033",
-    "govity_total": 2643,
-    "govity_possible": 2665,
-    "govity": 0.991745,
+    "govity_total": 2693,
+    "govity_possible": 2716,
+    "govity": 0.991532,
     "name": "Jiří Svoboda",
     "given_names": [
       "Jiří"
@@ -3036,9 +3036,9 @@
   },
   {
     "person_id": "psp:person:7055",
-    "govity_total": 818,
-    "govity_possible": 1812,
-    "govity": 0.451435,
+    "govity_total": 853,
+    "govity_possible": 1863,
+    "govity": 0.457864,
     "name": "Jiří Vojáček",
     "given_names": [
       "Jiří"
@@ -3187,9 +3187,9 @@
   },
   {
     "person_id": "psp:person:6946",
-    "govity_total": 2308,
-    "govity_possible": 2317,
-    "govity": 0.996116,
+    "govity_total": 2348,
+    "govity_possible": 2357,
+    "govity": 0.996182,
     "name": "Josef Váňa",
     "given_names": [
       "Josef"
@@ -3224,9 +3224,9 @@
   },
   {
     "person_id": "psp:person:7044",
-    "govity_total": 1062,
-    "govity_possible": 2316,
-    "govity": 0.458549,
+    "govity_total": 1092,
+    "govity_possible": 2365,
+    "govity": 0.461734,
     "name": "Julie Smejkalová",
     "given_names": [
       "Julie"
@@ -3261,9 +3261,9 @@
   },
   {
     "person_id": "psp:person:6447",
-    "govity_total": 2681,
-    "govity_possible": 2686,
-    "govity": 0.998138,
+    "govity_total": 2721,
+    "govity_possible": 2726,
+    "govity": 0.998166,
     "name": "Kamal Farhan",
     "given_names": [
       "Kamal"
@@ -3338,9 +3338,9 @@
   },
   {
     "person_id": "psp:person:7002",
-    "govity_total": 960,
-    "govity_possible": 1977,
-    "govity": 0.485584,
+    "govity_total": 999,
+    "govity_possible": 2016,
+    "govity": 0.495536,
     "name": "Karel Dvořák",
     "given_names": [
       "Karel"
@@ -3375,9 +3375,9 @@
   },
   {
     "person_id": "psp:person:6751",
-    "govity_total": 1347,
-    "govity_possible": 2622,
-    "govity": 0.51373,
+    "govity_total": 1371,
+    "govity_possible": 2673,
+    "govity": 0.512907,
     "name": "Karel Haas",
     "given_names": [
       "Karel"
@@ -3412,9 +3412,9 @@
   },
   {
     "person_id": "psp:person:6621",
-    "govity_total": 1214,
-    "govity_possible": 1216,
-    "govity": 0.998355,
+    "govity_total": 1253,
+    "govity_possible": 1255,
+    "govity": 0.998406,
     "name": "Karel Havlíček",
     "given_names": [
       "Karel"
@@ -3449,9 +3449,9 @@
   },
   {
     "person_id": "psp:person:6240",
-    "govity_total": 1998,
-    "govity_possible": 2005,
-    "govity": 0.996509,
+    "govity_total": 2030,
+    "govity_possible": 2038,
+    "govity": 0.996075,
     "name": "Karel Tureček",
     "given_names": [
       "Karel"
@@ -3486,9 +3486,9 @@
   },
   {
     "person_id": "psp:person:7005",
-    "govity_total": 2743,
-    "govity_possible": 2745,
-    "govity": 0.999271,
+    "govity_total": 2794,
+    "govity_possible": 2796,
+    "govity": 0.999285,
     "name": "Karin Gajdová",
     "given_names": [
       "Karin"
@@ -3523,9 +3523,9 @@
   },
   {
     "person_id": "psp:person:6999",
-    "govity_total": 867,
-    "govity_possible": 1984,
-    "govity": 0.436996,
+    "govity_total": 900,
+    "govity_possible": 2035,
+    "govity": 0.44226,
     "name": "Katerina Demetrashvili",
     "given_names": [
       "Katerina"
@@ -3560,9 +3560,9 @@
   },
   {
     "person_id": "psp:person:7048",
-    "govity_total": 1020,
-    "govity_possible": 2169,
-    "govity": 0.470263,
+    "govity_total": 1053,
+    "govity_possible": 2220,
+    "govity": 0.474324,
     "name": "Kateřina Stojanová",
     "given_names": [
       "Kateřina"
@@ -3597,9 +3597,9 @@
   },
   {
     "person_id": "psp:person:6172",
-    "govity_total": 2039,
-    "govity_possible": 2046,
-    "govity": 0.996579,
+    "govity_total": 2090,
+    "govity_possible": 2097,
+    "govity": 0.996662,
     "name": "Ladislav Okleštěk",
     "given_names": [
       "Ladislav"
@@ -3634,9 +3634,9 @@
   },
   {
     "person_id": "psp:person:6431",
-    "govity_total": 2154,
-    "govity_possible": 2163,
-    "govity": 0.995839,
+    "govity_total": 2205,
+    "govity_possible": 2214,
+    "govity": 0.995935,
     "name": "Lenka Dražilová",
     "given_names": [
       "Lenka"
@@ -3671,9 +3671,9 @@
   },
   {
     "person_id": "psp:person:7023",
-    "govity_total": 1000,
-    "govity_possible": 2276,
-    "govity": 0.439367,
+    "govity_total": 1033,
+    "govity_possible": 2327,
+    "govity": 0.443919,
     "name": "Lenka Martínková Španihelová",
     "given_names": [
       "Lenka"
@@ -3745,9 +3745,9 @@
   },
   {
     "person_id": "psp:person:6693",
-    "govity_total": 798,
-    "govity_possible": 1639,
-    "govity": 0.486882,
+    "govity_total": 816,
+    "govity_possible": 1678,
+    "govity": 0.486293,
     "name": "Libor Hoppe",
     "given_names": [
       "Libor"
@@ -3782,9 +3782,9 @@
   },
   {
     "person_id": "psp:person:6787",
-    "govity_total": 1243,
-    "govity_possible": 2511,
-    "govity": 0.495022,
+    "govity_total": 1267,
+    "govity_possible": 2562,
+    "govity": 0.494536,
     "name": "Libor Turek",
     "given_names": [
       "Libor"
@@ -3819,9 +3819,9 @@
   },
   {
     "person_id": "psp:person:7058",
-    "govity_total": 2480,
-    "govity_possible": 2517,
-    "govity": 0.9853,
+    "govity_total": 2522,
+    "govity_possible": 2559,
+    "govity": 0.985541,
     "name": "Libor Vondráček",
     "given_names": [
       "Libor"
@@ -3856,8 +3856,8 @@
   },
   {
     "person_id": "psp:person:6544",
-    "govity_total": 1995,
-    "govity_possible": 1995,
+    "govity_total": 2026,
+    "govity_possible": 2026,
     "govity": 1.0,
     "name": "Lubomír Metnar",
     "given_names": [
@@ -3893,9 +3893,9 @@
   },
   {
     "person_id": "psp:person:6730",
-    "govity_total": 2633,
-    "govity_possible": 2655,
-    "govity": 0.991714,
+    "govity_total": 2684,
+    "govity_possible": 2706,
+    "govity": 0.99187,
     "name": "Lubomír Wenzl",
     "given_names": [
       "Lubomír"
@@ -3930,9 +3930,9 @@
   },
   {
     "person_id": "psp:person:6989",
-    "govity_total": 1143,
-    "govity_possible": 2323,
-    "govity": 0.492036,
+    "govity_total": 1166,
+    "govity_possible": 2373,
+    "govity": 0.491361,
     "name": "Lucie Bartošová",
     "given_names": [
       "Lucie"
@@ -3967,9 +3967,9 @@
   },
   {
     "person_id": "psp:person:7042",
-    "govity_total": 870,
-    "govity_possible": 1948,
-    "govity": 0.446612,
+    "govity_total": 903,
+    "govity_possible": 1999,
+    "govity": 0.451726,
     "name": "Lucie Sedmihradská",
     "given_names": [
       "Lucie"
@@ -4004,9 +4004,9 @@
   },
   {
     "person_id": "psp:person:6479",
-    "govity_total": 2780,
-    "govity_possible": 2831,
-    "govity": 0.981985,
+    "govity_total": 2831,
+    "govity_possible": 2882,
+    "govity": 0.982304,
     "name": "Lucie Šafránková",
     "given_names": [
       "Lucie"
@@ -4041,9 +4041,9 @@
   },
   {
     "person_id": "psp:person:6789",
-    "govity_total": 945,
-    "govity_possible": 2226,
-    "govity": 0.424528,
+    "govity_total": 973,
+    "govity_possible": 2266,
+    "govity": 0.429391,
     "name": "Lukáš Vlček",
     "given_names": [
       "Lukáš"
@@ -4078,9 +4078,9 @@
   },
   {
     "person_id": "psp:person:4",
-    "govity_total": 1259,
-    "govity_possible": 2377,
-    "govity": 0.529659,
+    "govity_total": 1282,
+    "govity_possible": 2428,
+    "govity": 0.528007,
     "name": "Marek Benda",
     "given_names": [
       "Marek"
@@ -4115,9 +4115,9 @@
   },
   {
     "person_id": "psp:person:6533",
-    "govity_total": 2804,
-    "govity_possible": 2849,
-    "govity": 0.984205,
+    "govity_total": 2844,
+    "govity_possible": 2889,
+    "govity": 0.984424,
     "name": "Marek Novák",
     "given_names": [
       "Marek"
@@ -4152,9 +4152,9 @@
   },
   {
     "person_id": "psp:person:6513",
-    "govity_total": 1165,
-    "govity_possible": 2428,
-    "govity": 0.479819,
+    "govity_total": 1200,
+    "govity_possible": 2479,
+    "govity": 0.484066,
     "name": "Marek Výborný",
     "given_names": [
       "Marek"
@@ -4189,9 +4189,9 @@
   },
   {
     "person_id": "psp:person:6154",
-    "govity_total": 887,
-    "govity_possible": 1974,
-    "govity": 0.449341,
+    "govity_total": 923,
+    "govity_possible": 2025,
+    "govity": 0.455802,
     "name": "Marek Ženíšek",
     "given_names": [
       "Marek"
@@ -4226,9 +4226,9 @@
   },
   {
     "person_id": "psp:person:6205",
-    "govity_total": 860,
-    "govity_possible": 1929,
-    "govity": 0.445827,
+    "govity_total": 893,
+    "govity_possible": 1978,
+    "govity": 0.451466,
     "name": "Marian Jurečka",
     "given_names": [
       "Marian"
@@ -4263,9 +4263,9 @@
   },
   {
     "person_id": "psp:person:7018",
-    "govity_total": 1158,
-    "govity_possible": 2478,
-    "govity": 0.467312,
+    "govity_total": 1194,
+    "govity_possible": 2529,
+    "govity": 0.472123,
     "name": "Marie Kršková",
     "given_names": [
       "Marie"
@@ -4300,9 +4300,9 @@
   },
   {
     "person_id": "psp:person:6745",
-    "govity_total": 2524,
-    "govity_possible": 2567,
-    "govity": 0.983249,
+    "govity_total": 2532,
+    "govity_possible": 2575,
+    "govity": 0.983301,
     "name": "Marie Pošarová",
     "given_names": [
       "Marie"
@@ -4377,9 +4377,9 @@
   },
   {
     "person_id": "psp:person:6435",
-    "govity_total": 1199,
-    "govity_possible": 2490,
-    "govity": 0.481526,
+    "govity_total": 1223,
+    "govity_possible": 2539,
+    "govity": 0.481686,
     "name": "Martin Baxa",
     "given_names": [
       "Martin"
@@ -4414,9 +4414,9 @@
   },
   {
     "person_id": "psp:person:6211",
-    "govity_total": 1939,
-    "govity_possible": 1951,
-    "govity": 0.993849,
+    "govity_total": 1979,
+    "govity_possible": 1991,
+    "govity": 0.993973,
     "name": "Martin Kolovratník",
     "given_names": [
       "Martin"
@@ -4451,9 +4451,9 @@
   },
   {
     "person_id": "psp:person:7021",
-    "govity_total": 2614,
-    "govity_possible": 2647,
-    "govity": 0.987533,
+    "govity_total": 2664,
+    "govity_possible": 2697,
+    "govity": 0.987764,
     "name": "Martin Kupec",
     "given_names": [
       "Martin"
@@ -4488,9 +4488,9 @@
   },
   {
     "person_id": "psp:person:6538",
-    "govity_total": 614,
-    "govity_possible": 1573,
-    "govity": 0.390337,
+    "govity_total": 638,
+    "govity_possible": 1622,
+    "govity": 0.393342,
     "name": "Martin Kupka",
     "given_names": [
       "Martin"
@@ -4525,9 +4525,9 @@
   },
   {
     "person_id": "psp:person:7062",
-    "govity_total": 2557,
-    "govity_possible": 2567,
-    "govity": 0.996104,
+    "govity_total": 2608,
+    "govity_possible": 2618,
+    "govity": 0.99618,
     "name": "Martin Záhoř",
     "given_names": [
       "Martin"
@@ -4562,9 +4562,9 @@
   },
   {
     "person_id": "psp:person:7065",
-    "govity_total": 940,
-    "govity_possible": 2207,
-    "govity": 0.425918,
+    "govity_total": 972,
+    "govity_possible": 2258,
+    "govity": 0.430469,
     "name": "Martin Šmída",
     "given_names": [
       "Martin"
@@ -4599,9 +4599,9 @@
   },
   {
     "person_id": "psp:person:7006",
-    "govity_total": 1909,
-    "govity_possible": 1950,
-    "govity": 0.978974,
+    "govity_total": 1957,
+    "govity_possible": 2001,
+    "govity": 0.978011,
     "name": "Matěj Gregor",
     "given_names": [
       "Matěj"
@@ -4636,9 +4636,9 @@
   },
   {
     "person_id": "psp:person:7011",
-    "govity_total": 914,
-    "govity_possible": 2028,
-    "govity": 0.45069,
+    "govity_total": 946,
+    "govity_possible": 2079,
+    "govity": 0.455026,
     "name": "Matěj Hlavatý",
     "given_names": [
       "Matěj"
@@ -4673,9 +4673,9 @@
   },
   {
     "person_id": "psp:person:6754",
-    "govity_total": 874,
-    "govity_possible": 1765,
-    "govity": 0.495184,
+    "govity_total": 906,
+    "govity_possible": 1814,
+    "govity": 0.499449,
     "name": "Matěj Ondřej Havel",
     "given_names": [
       "Matěj Ondřej"
@@ -4710,9 +4710,9 @@
   },
   {
     "person_id": "psp:person:7024",
-    "govity_total": 1029,
-    "govity_possible": 2268,
-    "govity": 0.453704,
+    "govity_total": 1061,
+    "govity_possible": 2319,
+    "govity": 0.457525,
     "name": "Michaela Moricová",
     "given_names": [
       "Michaela"
@@ -4747,9 +4747,9 @@
   },
   {
     "person_id": "psp:person:6767",
-    "govity_total": 911,
-    "govity_possible": 1852,
-    "govity": 0.491901,
+    "govity_total": 937,
+    "govity_possible": 1891,
+    "govity": 0.495505,
     "name": "Michaela Řehková",
     "given_names": [
       "Michaela"
@@ -4784,9 +4784,9 @@
   },
   {
     "person_id": "psp:person:6763",
-    "govity_total": 1034,
-    "govity_possible": 2409,
-    "govity": 0.429224,
+    "govity_total": 1064,
+    "govity_possible": 2458,
+    "govity": 0.432872,
     "name": "Michaela Šebelová",
     "given_names": [
       "Michaela"
@@ -4821,9 +4821,9 @@
   },
   {
     "person_id": "psp:person:6216",
-    "govity_total": 959,
-    "govity_possible": 1973,
-    "govity": 0.486062,
+    "govity_total": 992,
+    "govity_possible": 2013,
+    "govity": 0.492797,
     "name": "Michal Kučera",
     "given_names": [
       "Michal"
@@ -4858,9 +4858,9 @@
   },
   {
     "person_id": "psp:person:6523",
-    "govity_total": 2549,
-    "govity_possible": 2565,
-    "govity": 0.993762,
+    "govity_total": 2600,
+    "govity_possible": 2616,
+    "govity": 0.993884,
     "name": "Michal Ratiborský",
     "given_names": [
       "Michal"
@@ -4895,9 +4895,9 @@
   },
   {
     "person_id": "psp:person:6796",
-    "govity_total": 1088,
-    "govity_possible": 2512,
-    "govity": 0.433121,
+    "govity_total": 1120,
+    "govity_possible": 2563,
+    "govity": 0.436988,
     "name": "Michal Zuna",
     "given_names": [
       "Michal"
@@ -4932,9 +4932,9 @@
   },
   {
     "person_id": "psp:person:6185",
-    "govity_total": 2646,
-    "govity_possible": 2649,
-    "govity": 0.998867,
+    "govity_total": 2697,
+    "govity_possible": 2700,
+    "govity": 0.998889,
     "name": "Milan Brázdil",
     "given_names": [
       "Milan"
@@ -4969,9 +4969,9 @@
   },
   {
     "person_id": "psp:person:6201",
-    "govity_total": 2804,
-    "govity_possible": 2813,
-    "govity": 0.996801,
+    "govity_total": 2855,
+    "govity_possible": 2864,
+    "govity": 0.996858,
     "name": "Miloslav Janulík",
     "given_names": [
       "Miloslav"
@@ -5006,9 +5006,9 @@
   },
   {
     "person_id": "psp:person:7016",
-    "govity_total": 2450,
-    "govity_possible": 2484,
-    "govity": 0.986312,
+    "govity_total": 2499,
+    "govity_possible": 2535,
+    "govity": 0.985799,
     "name": "Miroslav Krejčí",
     "given_names": [
       "Miroslav"
@@ -5043,9 +5043,9 @@
   },
   {
     "person_id": "psp:person:6688",
-    "govity_total": 2838,
-    "govity_possible": 2859,
-    "govity": 0.992655,
+    "govity_total": 2889,
+    "govity_possible": 2910,
+    "govity": 0.992784,
     "name": "Miroslav Samaš",
     "given_names": [
       "Miroslav"
@@ -5080,9 +5080,9 @@
   },
   {
     "person_id": "psp:person:6064",
-    "govity_total": 2113,
-    "govity_possible": 2166,
-    "govity": 0.975531,
+    "govity_total": 2164,
+    "govity_possible": 2217,
+    "govity": 0.976094,
     "name": "Miroslav Ševčík",
     "given_names": [
       "Miroslav"
@@ -5117,9 +5117,9 @@
   },
   {
     "person_id": "psp:person:7064",
-    "govity_total": 2619,
-    "govity_possible": 2646,
-    "govity": 0.989796,
+    "govity_total": 2630,
+    "govity_possible": 2657,
+    "govity": 0.989838,
     "name": "Miroslav Žbánek",
     "given_names": [
       "Miroslav"
@@ -5154,9 +5154,9 @@
   },
   {
     "person_id": "psp:person:6994",
-    "govity_total": 1049,
-    "govity_possible": 2264,
-    "govity": 0.463339,
+    "govity_total": 1056,
+    "govity_possible": 2277,
+    "govity": 0.463768,
     "name": "Monika Brzesková",
     "given_names": [
       "Monika"
@@ -5191,9 +5191,9 @@
   },
   {
     "person_id": "psp:person:7007",
-    "govity_total": 2663,
-    "govity_possible": 2678,
-    "govity": 0.994399,
+    "govity_total": 2714,
+    "govity_possible": 2729,
+    "govity": 0.994503,
     "name": "Monika Hubíková",
     "given_names": [
       "Monika"
@@ -5228,9 +5228,9 @@
   },
   {
     "person_id": "psp:person:6475",
-    "govity_total": 2519,
-    "govity_possible": 2528,
-    "govity": 0.99644,
+    "govity_total": 2566,
+    "govity_possible": 2575,
+    "govity": 0.996505,
     "name": "Monika Oborná",
     "given_names": [
       "Monika"
@@ -5265,9 +5265,9 @@
   },
   {
     "person_id": "psp:person:6473",
-    "govity_total": 1130,
-    "govity_possible": 2575,
-    "govity": 0.438835,
+    "govity_total": 1158,
+    "govity_possible": 2614,
+    "govity": 0.442999,
     "name": "Olga Richterová",
     "given_names": [
       "Olga"
@@ -5302,9 +5302,9 @@
   },
   {
     "person_id": "psp:person:6623",
-    "govity_total": 2763,
-    "govity_possible": 2843,
-    "govity": 0.971861,
+    "govity_total": 2813,
+    "govity_possible": 2893,
+    "govity": 0.972347,
     "name": "Ondřej Babka",
     "given_names": [
       "Ondřej"
@@ -5376,9 +5376,9 @@
   },
   {
     "person_id": "psp:person:7060",
-    "govity_total": 2835,
-    "govity_possible": 2864,
-    "govity": 0.989874,
+    "govity_total": 2886,
+    "govity_possible": 2915,
+    "govity": 0.990051,
     "name": "Otto Vopěnka",
     "given_names": [
       "Otto"
@@ -5413,9 +5413,9 @@
   },
   {
     "person_id": "psp:person:6487",
-    "govity_total": 2471,
-    "govity_possible": 2522,
-    "govity": 0.979778,
+    "govity_total": 2522,
+    "govity_possible": 2573,
+    "govity": 0.980179,
     "name": "Patrik Nacher",
     "given_names": [
       "Patrik"
@@ -5450,9 +5450,9 @@
   },
   {
     "person_id": "psp:person:7031",
-    "govity_total": 2583,
-    "govity_possible": 2589,
-    "govity": 0.997683,
+    "govity_total": 2634,
+    "govity_possible": 2640,
+    "govity": 0.997727,
     "name": "Patrik Pařil",
     "given_names": [
       "Patrik"
@@ -5487,9 +5487,9 @@
   },
   {
     "person_id": "psp:person:6988",
-    "govity_total": 2696,
-    "govity_possible": 2737,
-    "govity": 0.98502,
+    "govity_total": 2747,
+    "govity_possible": 2788,
+    "govity": 0.985294,
     "name": "Pavel Bartoň",
     "given_names": [
       "Pavel"
@@ -5524,9 +5524,9 @@
   },
   {
     "person_id": "psp:person:6603",
-    "govity_total": 769,
-    "govity_possible": 1505,
-    "govity": 0.510963,
+    "govity_total": 790,
+    "govity_possible": 1545,
+    "govity": 0.511327,
     "name": "Pavel Karpíšek",
     "given_names": [
       "Pavel"
@@ -5561,9 +5561,9 @@
   },
   {
     "person_id": "psp:person:7029",
-    "govity_total": 2479,
-    "govity_possible": 2495,
-    "govity": 0.993587,
+    "govity_total": 2530,
+    "govity_possible": 2546,
+    "govity": 0.993716,
     "name": "Pavel Outrata",
     "given_names": [
       "Pavel"
@@ -5598,9 +5598,9 @@
   },
   {
     "person_id": "psp:person:6520",
-    "govity_total": 2787,
-    "govity_possible": 2802,
-    "govity": 0.994647,
+    "govity_total": 2827,
+    "govity_possible": 2842,
+    "govity": 0.994722,
     "name": "Pavel Růžička",
     "given_names": [
       "Pavel"
@@ -5635,9 +5635,9 @@
   },
   {
     "person_id": "psp:person:5226",
-    "govity_total": 815,
-    "govity_possible": 1512,
-    "govity": 0.539021,
+    "govity_total": 839,
+    "govity_possible": 1563,
+    "govity": 0.536788,
     "name": "Pavel Žáček",
     "given_names": [
       "Pavel"
@@ -5672,9 +5672,9 @@
   },
   {
     "person_id": "psp:person:6762",
-    "govity_total": 1041,
-    "govity_possible": 2140,
-    "govity": 0.486449,
+    "govity_total": 1077,
+    "govity_possible": 2191,
+    "govity": 0.491556,
     "name": "Pavla Pivoňka Vaňková",
     "given_names": [
       "Pavla"
@@ -5709,9 +5709,9 @@
   },
   {
     "person_id": "psp:person:346",
-    "govity_total": 1104,
-    "govity_possible": 2275,
-    "govity": 0.485275,
+    "govity_total": 1123,
+    "govity_possible": 2314,
+    "govity": 0.485307,
     "name": "Petr Bendl",
     "given_names": [
       "Petr"
@@ -5746,9 +5746,9 @@
   },
   {
     "person_id": "psp:person:6074",
-    "govity_total": 808,
-    "govity_possible": 1825,
-    "govity": 0.44274,
+    "govity_total": 828,
+    "govity_possible": 1864,
+    "govity": 0.444206,
     "name": "Petr Fiala",
     "given_names": [
       "Petr"
@@ -5783,9 +5783,9 @@
   },
   {
     "person_id": "psp:person:6881",
-    "govity_total": 890,
-    "govity_possible": 2075,
-    "govity": 0.428916,
+    "govity_total": 919,
+    "govity_possible": 2115,
+    "govity": 0.434515,
     "name": "Petr Hladík",
     "given_names": [
       "Petr"
@@ -5820,9 +5820,9 @@
   },
   {
     "person_id": "psp:person:7014",
-    "govity_total": 2679,
-    "govity_possible": 2699,
-    "govity": 0.99259,
+    "govity_total": 2730,
+    "govity_possible": 2750,
+    "govity": 0.992727,
     "name": "Petr Kowanda",
     "given_names": [
       "Petr"
@@ -5934,9 +5934,9 @@
   },
   {
     "person_id": "psp:person:6518",
-    "govity_total": 2666,
-    "govity_possible": 2690,
-    "govity": 0.991078,
+    "govity_total": 2717,
+    "govity_possible": 2741,
+    "govity": 0.991244,
     "name": "Petr Sadovský",
     "given_names": [
       "Petr"
@@ -5971,9 +5971,9 @@
   },
   {
     "person_id": "psp:person:7045",
-    "govity_total": 1087,
-    "govity_possible": 2212,
-    "govity": 0.49141,
+    "govity_total": 1091,
+    "govity_possible": 2223,
+    "govity": 0.490778,
     "name": "Petr Sokol",
     "given_names": [
       "Petr"
@@ -6008,9 +6008,9 @@
   },
   {
     "person_id": "psp:person:6490",
-    "govity_total": 2621,
-    "govity_possible": 2626,
-    "govity": 0.998096,
+    "govity_total": 2672,
+    "govity_possible": 2677,
+    "govity": 0.998132,
     "name": "Petr Vrána",
     "given_names": [
       "Petr"
@@ -6045,9 +6045,9 @@
   },
   {
     "person_id": "psp:person:6508",
-    "govity_total": 2196,
-    "govity_possible": 2240,
-    "govity": 0.980357,
+    "govity_total": 2246,
+    "govity_possible": 2290,
+    "govity": 0.980786,
     "name": "Radek Koten",
     "given_names": [
       "Radek"
@@ -6082,9 +6082,9 @@
   },
   {
     "person_id": "psp:person:6165",
-    "govity_total": 2231,
-    "govity_possible": 2247,
-    "govity": 0.992879,
+    "govity_total": 2279,
+    "govity_possible": 2297,
+    "govity": 0.992164,
     "name": "Radek Vondráček",
     "given_names": [
       "Radek"
@@ -6119,9 +6119,9 @@
   },
   {
     "person_id": "psp:person:5459",
-    "govity_total": 2012,
-    "govity_possible": 2051,
-    "govity": 0.980985,
+    "govity_total": 2063,
+    "govity_possible": 2102,
+    "govity": 0.981446,
     "name": "Radim Fiala",
     "given_names": [
       "Radim"
@@ -6156,9 +6156,9 @@
   },
   {
     "person_id": "psp:person:6770",
-    "govity_total": 2550,
-    "govity_possible": 2558,
-    "govity": 0.996873,
+    "govity_total": 2563,
+    "govity_possible": 2571,
+    "govity": 0.996888,
     "name": "Renata Oulehlová",
     "given_names": [
       "Renata"
@@ -6193,9 +6193,9 @@
   },
   {
     "person_id": "psp:person:7054",
-    "govity_total": 2411,
-    "govity_possible": 2433,
-    "govity": 0.990958,
+    "govity_total": 2461,
+    "govity_possible": 2484,
+    "govity": 0.990741,
     "name": "Renata Vesecká",
     "given_names": [
       "Renata"
@@ -6230,9 +6230,9 @@
   },
   {
     "person_id": "psp:person:6793",
-    "govity_total": 947,
-    "govity_possible": 1993,
-    "govity": 0.475163,
+    "govity_total": 971,
+    "govity_possible": 2043,
+    "govity": 0.475281,
     "name": "Renáta Zajíčková",
     "given_names": [
       "Renáta"
@@ -6307,9 +6307,9 @@
   },
   {
     "person_id": "psp:person:6509",
-    "govity_total": 2033,
-    "govity_possible": 2056,
-    "govity": 0.988813,
+    "govity_total": 2084,
+    "govity_possible": 2107,
+    "govity": 0.989084,
     "name": "Robert Králíček",
     "given_names": [
       "Robert"
@@ -6344,9 +6344,9 @@
   },
   {
     "person_id": "psp:person:6549",
-    "govity_total": 1044,
-    "govity_possible": 1065,
-    "govity": 0.980282,
+    "govity_total": 1094,
+    "govity_possible": 1115,
+    "govity": 0.981166,
     "name": "Robert Plaga",
     "given_names": [
       "Robert"
@@ -6381,9 +6381,9 @@
   },
   {
     "person_id": "psp:person:6743",
-    "govity_total": 2792,
-    "govity_possible": 2805,
-    "govity": 0.995365,
+    "govity_total": 2843,
+    "govity_possible": 2856,
+    "govity": 0.995448,
     "name": "Robert Stržínek",
     "given_names": [
       "Robert"
@@ -6418,9 +6418,9 @@
   },
   {
     "person_id": "psp:person:6215",
-    "govity_total": 2793,
-    "govity_possible": 2805,
-    "govity": 0.995722,
+    "govity_total": 2844,
+    "govity_possible": 2856,
+    "govity": 0.995798,
     "name": "Roman Kubíček",
     "given_names": [
       "Roman"
@@ -6495,9 +6495,9 @@
   },
   {
     "person_id": "psp:person:6786",
-    "govity_total": 1117,
-    "govity_possible": 2407,
-    "govity": 0.464063,
+    "govity_total": 1147,
+    "govity_possible": 2447,
+    "govity": 0.468737,
     "name": "Róbert Teleky",
     "given_names": [
       "Róbert"
@@ -6532,9 +6532,9 @@
   },
   {
     "person_id": "psp:person:7057",
-    "govity_total": 1017,
-    "govity_possible": 2283,
-    "govity": 0.445466,
+    "govity_total": 1049,
+    "govity_possible": 2334,
+    "govity": 0.449443,
     "name": "Samuel Volpe",
     "given_names": [
       "Samuel"
@@ -6606,9 +6606,9 @@
   },
   {
     "person_id": "psp:person:6468",
-    "govity_total": 2759,
-    "govity_possible": 2769,
-    "govity": 0.996389,
+    "govity_total": 2810,
+    "govity_possible": 2820,
+    "govity": 0.996454,
     "name": "Taťána Malá",
     "given_names": [
       "Taťána"
@@ -6643,9 +6643,9 @@
   },
   {
     "person_id": "psp:person:6555",
-    "govity_total": 902,
-    "govity_possible": 2166,
-    "govity": 0.416436,
+    "govity_total": 931,
+    "govity_possible": 2206,
+    "govity": 0.422031,
     "name": "Tom Philipp",
     "given_names": [
       "Tom"
@@ -6680,9 +6680,9 @@
   },
   {
     "person_id": "psp:person:6105",
-    "govity_total": 2551,
-    "govity_possible": 2594,
-    "govity": 0.983423,
+    "govity_total": 2602,
+    "govity_possible": 2645,
+    "govity": 0.983743,
     "name": "Tomio Okamura",
     "given_names": [
       "Tomio"
@@ -6717,9 +6717,9 @@
   },
   {
     "person_id": "psp:person:7001",
-    "govity_total": 2801,
-    "govity_possible": 2853,
-    "govity": 0.981774,
+    "govity_total": 2852,
+    "govity_possible": 2904,
+    "govity": 0.982094,
     "name": "Tomáš Doležal",
     "given_names": [
       "Tomáš"
@@ -6754,9 +6754,9 @@
   },
   {
     "person_id": "psp:person:6756",
-    "govity_total": 2820,
-    "govity_possible": 2848,
-    "govity": 0.990169,
+    "govity_total": 2871,
+    "govity_possible": 2899,
+    "govity": 0.990341,
     "name": "Tomáš Helebrant",
     "given_names": [
       "Tomáš"
@@ -6791,9 +6791,9 @@
   },
   {
     "person_id": "psp:person:6506",
-    "govity_total": 2566,
-    "govity_possible": 2576,
-    "govity": 0.996118,
+    "govity_total": 2614,
+    "govity_possible": 2624,
+    "govity": 0.996189,
     "name": "Tomáš Kohoutek",
     "given_names": [
       "Tomáš"
@@ -6828,9 +6828,9 @@
   },
   {
     "person_id": "psp:person:7051",
-    "govity_total": 997,
-    "govity_possible": 2352,
-    "govity": 0.423895,
+    "govity_total": 1001,
+    "govity_possible": 2362,
+    "govity": 0.423793,
     "name": "Vendula Svobodová",
     "given_names": [
       "Vendula"
@@ -6865,9 +6865,9 @@
   },
   {
     "person_id": "psp:person:7013",
-    "govity_total": 1023,
-    "govity_possible": 2448,
-    "govity": 0.417892,
+    "govity_total": 1056,
+    "govity_possible": 2499,
+    "govity": 0.422569,
     "name": "Veronika Kovářová",
     "given_names": [
       "Veronika"
@@ -6902,9 +6902,9 @@
   },
   {
     "person_id": "psp:person:7012",
-    "govity_total": 2610,
-    "govity_possible": 2628,
-    "govity": 0.993151,
+    "govity_total": 2661,
+    "govity_possible": 2679,
+    "govity": 0.993281,
     "name": "Vladimír Kolek",
     "given_names": [
       "Vladimír"
@@ -6939,9 +6939,9 @@
   },
   {
     "person_id": "psp:person:7034",
-    "govity_total": 1706,
-    "govity_possible": 1786,
-    "govity": 0.955207,
+    "govity_total": 1708,
+    "govity_possible": 1788,
+    "govity": 0.955257,
     "name": "Vladimír Pikora",
     "given_names": [
       "Vladimír"
@@ -6976,9 +6976,9 @@
   },
   {
     "person_id": "psp:person:7066",
-    "govity_total": 2843,
-    "govity_possible": 2871,
-    "govity": 0.990247,
+    "govity_total": 2894,
+    "govity_possible": 2922,
+    "govity": 0.990418,
     "name": "Vlastimil Hebr",
     "given_names": [
       "Vlastimil"
@@ -7013,9 +7013,9 @@
   },
   {
     "person_id": "psp:person:6482",
-    "govity_total": 863,
-    "govity_possible": 2058,
-    "govity": 0.419339,
+    "govity_total": 899,
+    "govity_possible": 2109,
+    "govity": 0.426268,
     "name": "Vlastimil Válek",
     "given_names": [
       "Vlastimil"
@@ -7050,9 +7050,9 @@
   },
   {
     "person_id": "psp:person:7017",
-    "govity_total": 1814,
-    "govity_possible": 1825,
-    "govity": 0.993973,
+    "govity_total": 1865,
+    "govity_possible": 1876,
+    "govity": 0.994136,
     "name": "Vojtěch Krňanský",
     "given_names": [
       "Vojtěch"
@@ -7087,9 +7087,9 @@
   },
   {
     "person_id": "psp:person:6486",
-    "govity_total": 1062,
-    "govity_possible": 1970,
-    "govity": 0.539086,
+    "govity_total": 1084,
+    "govity_possible": 2019,
+    "govity": 0.536899,
     "name": "Vojtěch Munzar",
     "given_names": [
       "Vojtěch"
@@ -7161,9 +7161,9 @@
   },
   {
     "person_id": "psp:person:7053",
-    "govity_total": 2393,
-    "govity_possible": 2411,
-    "govity": 0.992534,
+    "govity_total": 2406,
+    "govity_possible": 2424,
+    "govity": 0.992574,
     "name": "Václav Trojan",
     "given_names": [
       "Václav"
@@ -7198,9 +7198,9 @@
   },
   {
     "person_id": "psp:person:6524",
-    "govity_total": 800,
-    "govity_possible": 1788,
-    "govity": 0.447427,
+    "govity_total": 827,
+    "govity_possible": 1827,
+    "govity": 0.452655,
     "name": "Vít Rakušan",
     "given_names": [
       "Vít"
@@ -7235,9 +7235,9 @@
   },
   {
     "person_id": "psp:person:7039",
-    "govity_total": 1199,
-    "govity_possible": 2443,
-    "govity": 0.49079,
+    "govity_total": 1222,
+    "govity_possible": 2494,
+    "govity": 0.489976,
     "name": "Vítězslav Schrek",
     "given_names": [
       "Vítězslav"
@@ -7309,9 +7309,9 @@
   },
   {
     "person_id": "psp:person:6214",
-    "govity_total": 1105,
-    "govity_possible": 2423,
-    "govity": 0.456046,
+    "govity_total": 1134,
+    "govity_possible": 2463,
+    "govity": 0.460414,
     "name": "Věra Kovářová",
     "given_names": [
       "Věra"
@@ -7346,9 +7346,9 @@
   },
   {
     "person_id": "psp:person:7008",
-    "govity_total": 1049,
-    "govity_possible": 2335,
-    "govity": 0.449251,
+    "govity_total": 1054,
+    "govity_possible": 2346,
+    "govity": 0.449275,
     "name": "Zdena Kašparová",
     "given_names": [
       "Zdena"
@@ -7383,9 +7383,9 @@
   },
   {
     "person_id": "psp:person:6804",
-    "govity_total": 844,
-    "govity_possible": 1811,
-    "govity": 0.466041,
+    "govity_total": 869,
+    "govity_possible": 1862,
+    "govity": 0.466702,
     "name": "Zdenka Němečková Crkvenjaš",
     "given_names": [
       "Zdenka"
@@ -7420,9 +7420,9 @@
   },
   {
     "person_id": "psp:person:6552",
-    "govity_total": 939,
-    "govity_possible": 2181,
-    "govity": 0.430536,
+    "govity_total": 967,
+    "govity_possible": 2221,
+    "govity": 0.435389,
     "name": "Zdeněk Hřib",
     "given_names": [
       "Zdeněk"
@@ -7457,9 +7457,9 @@
   },
   {
     "person_id": "psp:person:6992",
-    "govity_total": 1046,
-    "govity_possible": 2462,
-    "govity": 0.424858,
+    "govity_total": 1079,
+    "govity_possible": 2513,
+    "govity": 0.429367,
     "name": "Zdeňka Blišťanová",
     "given_names": [
       "Zdeňka"
@@ -7494,9 +7494,9 @@
   },
   {
     "person_id": "psp:person:6467",
-    "govity_total": 1571,
-    "govity_possible": 1583,
-    "govity": 0.992419,
+    "govity_total": 1621,
+    "govity_possible": 1633,
+    "govity": 0.992652,
     "name": "Zuzana Majerová",
     "given_names": [
       "Zuzana"
@@ -7531,9 +7531,9 @@
   },
   {
     "person_id": "psp:person:7040",
-    "govity_total": 2085,
-    "govity_possible": 2086,
-    "govity": 0.999521,
+    "govity_total": 2136,
+    "govity_possible": 2137,
+    "govity": 0.999532,
     "name": "Zuzana Mrázová",
     "given_names": [
       "Zuzana"
@@ -7568,9 +7568,9 @@
   },
   {
     "person_id": "psp:person:6474",
-    "govity_total": 2839,
-    "govity_possible": 2856,
-    "govity": 0.994048,
+    "govity_total": 2890,
+    "govity_possible": 2907,
+    "govity": 0.994152,
     "name": "Zuzana Ožanová",
     "given_names": [
       "Zuzana"
@@ -7605,9 +7605,9 @@
   },
   {
     "person_id": "psp:person:7043",
-    "govity_total": 1059,
-    "govity_possible": 2110,
-    "govity": 0.501896,
+    "govity_total": 1084,
+    "govity_possible": 2160,
+    "govity": 0.501852,
     "name": "Štěpán Slovák",
     "given_names": [
       "Štěpán"
